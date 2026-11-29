@@ -5,37 +5,30 @@
   "websiteUrl": "http://jatmn.dev",
   "followers": 33,
   "following": 12,
-  "publicRepos": 36,
-  "updatedAt": "2026-11-28T13:18:17.260Z",
+  "publicRepos": 37,
+  "updatedAt": "2026-11-29T13:18:26.728Z",
   "privacy": {
     "contributionTotalsMayIncludePrivateActivity": true,
     "repositoryDetailsArePublicOnly": true
   },
   "contributions": {
-    "totalCommitContributions": 2387,
-    "totalPullRequestContributions": 1648,
-    "totalPullRequestReviewContributions": 1437,
+    "totalCommitContributions": 2501,
+    "totalPullRequestContributions": 1684,
+    "totalPullRequestReviewContributions": 1444,
     "totalIssueContributions": 544,
-    "totalRepositoriesWithContributedCommits": 30
+    "totalRepositoriesWithContributedCommits": 31
   },
   "contributionWindows": {
     "last30Days": {
-      "totalCommitContributions": 1241,
-      "totalPullRequestContributions": 836,
-      "totalPullRequestReviewContributions": 295,
+      "totalCommitContributions": 1351,
+      "totalPullRequestContributions": 868,
+      "totalPullRequestReviewContributions": 300,
       "totalIssueContributions": 398,
-      "totalRepositoriesWithContributedCommits": 21
+      "totalRepositoriesWithContributedCommits": 22
     }
   },
   "contributionTrends": {
     "last60Days": [
-      {
-        "date": "2026-09-30",
-        "count": 10,
-        "commits": 6,
-        "pullRequests": 0,
-        "reviews": 0
-      },
       {
         "date": "2026-10-01",
         "count": 16,
@@ -367,7 +360,7 @@
       },
       {
         "date": "2026-11-17",
-        "count": 99,
+        "count": 98,
         "commits": 15,
         "pullRequests": 14,
         "reviews": 15
@@ -423,7 +416,7 @@
       },
       {
         "date": "2026-11-25",
-        "count": 234,
+        "count": 232,
         "commits": 92,
         "pullRequests": 96,
         "reviews": 16
@@ -437,27 +430,27 @@
       },
       {
         "date": "2026-11-27",
-        "count": 152,
-        "commits": 65,
-        "pullRequests": 28,
+        "count": 176,
+        "commits": 90,
+        "pullRequests": 29,
         "reviews": 23
       },
       {
         "date": "2026-11-28",
-        "count": 1,
+        "count": 146,
+        "commits": 89,
+        "pullRequests": 35,
+        "reviews": 10
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
         "commits": 0,
         "pullRequests": 0,
         "reviews": 0
       }
     ],
     "last7Days": [
-      {
-        "date": "2026-11-22",
-        "count": 289,
-        "commits": 210,
-        "pullRequests": 77,
-        "reviews": 4
-      },
       {
         "date": "2026-11-23",
         "count": 201,
@@ -474,7 +467,7 @@
       },
       {
         "date": "2026-11-25",
-        "count": 234,
+        "count": 232,
         "commits": 92,
         "pullRequests": 96,
         "reviews": 16
@@ -488,14 +481,21 @@
       },
       {
         "date": "2026-11-27",
-        "count": 152,
-        "commits": 65,
-        "pullRequests": 28,
+        "count": 176,
+        "commits": 90,
+        "pullRequests": 29,
         "reviews": 23
       },
       {
         "date": "2026-11-28",
-        "count": 1,
+        "count": 146,
+        "commits": 89,
+        "pullRequests": 35,
+        "reviews": 10
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0,
         "commits": 0,
         "pullRequests": 0,
         "reviews": 0
@@ -508,33 +508,16 @@
       "nameWithOwner": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/46266943?s=80&u=86f0b5eeb3763a41da307bcff2b53c7017992713&v=4",
-      "stargazerCount": 28695,
-      "forkCount": 4091,
+      "stargazerCount": 28959,
+      "forkCount": 4116,
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
       },
-      "updatedAt": "2026-11-28T13:15:37Z",
+      "updatedAt": "2026-11-29T13:16:22Z",
       "contributionCounts": {
         "commits": 1,
         "pullRequests": 1
-      }
-    },
-    {
-      "name": "Cap",
-      "nameWithOwner": "CapSoftware/Cap",
-      "url": "https://github.com/CapSoftware/Cap",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/151241629?s=80&v=4",
-      "stargazerCount": 25722,
-      "forkCount": 2459,
-      "primaryLanguage": {
-        "name": "Rust",
-        "color": "#dea584"
-      },
-      "updatedAt": "2026-11-28T13:14:14Z",
-      "contributionCounts": {
-        "commits": 7,
-        "pullRequests": 7
       }
     },
     {
@@ -542,13 +525,13 @@
       "nameWithOwner": "nightly-labs/openbot",
       "url": "https://github.com/nightly-labs/openbot",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100160810?s=80&v=4",
-      "stargazerCount": 12016,
-      "forkCount": 1166,
+      "stargazerCount": 12422,
+      "forkCount": 1200,
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
       },
-      "updatedAt": "2026-11-28T13:08:05Z",
+      "updatedAt": "2026-11-29T13:15:59Z",
       "contributionCounts": {
         "commits": 1,
         "pullRequests": 2
@@ -559,15 +542,32 @@
       "nameWithOwner": "pnpm/pnpm",
       "url": "https://github.com/pnpm/pnpm",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/21320719?s=80&v=4",
-      "stargazerCount": 37172,
-      "forkCount": 2007,
+      "stargazerCount": 37184,
+      "forkCount": 2010,
       "primaryLanguage": {
         "name": "Rust",
         "color": "#dea584"
       },
-      "updatedAt": "2026-11-28T12:54:07Z",
+      "updatedAt": "2026-11-29T13:14:41Z",
       "contributionCounts": {
         "commits": 6,
+        "pullRequests": 7
+      }
+    },
+    {
+      "name": "Cap",
+      "nameWithOwner": "CapSoftware/Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/151241629?s=80&v=4",
+      "stargazerCount": 25759,
+      "forkCount": 2463,
+      "primaryLanguage": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "updatedAt": "2026-11-29T12:57:43Z",
+      "contributionCounts": {
+        "commits": 7,
         "pullRequests": 7
       }
     },
@@ -576,13 +576,13 @@
       "nameWithOwner": "Twigpine/openclaude",
       "url": "https://github.com/Twigpine/openclaude",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/268502891?s=80&v=4",
-      "stargazerCount": 34568,
-      "forkCount": 9123,
+      "stargazerCount": 34583,
+      "forkCount": 9124,
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
       },
-      "updatedAt": "2026-11-28T12:43:50Z",
+      "updatedAt": "2026-11-29T11:17:04Z",
       "contributionCounts": {
         "commits": 320,
         "pullRequests": 309
@@ -599,10 +599,27 @@
         "name": "Go",
         "color": "#00ADD8"
       },
-      "updatedAt": "2026-11-27T21:53:31Z",
+      "updatedAt": "2026-11-28T23:31:40Z",
       "contributionCounts": {
         "commits": 14,
         "pullRequests": 21
+      }
+    },
+    {
+      "name": "MagicKites",
+      "nameWithOwner": "jatmn/MagicKites",
+      "url": "https://github.com/jatmn/MagicKites",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/12479882?s=80&u=0aeeb4743dd9d0bce8cb88cb4905b0146d4c713c&v=4",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "updatedAt": "2026-11-28T19:16:06Z",
+      "contributionCounts": {
+        "commits": 86,
+        "pullRequests": 35
       }
     },
     {
@@ -737,8 +754,8 @@
       },
       "updatedAt": "2026-11-08T00:39:54Z",
       "contributionCounts": {
-        "commits": 576,
-        "pullRequests": 92
+        "commits": 604,
+        "pullRequests": 93
       }
     },
     {
@@ -824,23 +841,6 @@
       "contributionCounts": {
         "commits": 3,
         "pullRequests": 4
-      }
-    },
-    {
-      "name": "reset-button-relocator",
-      "nameWithOwner": "jatmn/reset-button-relocator",
-      "url": "https://github.com/jatmn/reset-button-relocator",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/12479882?s=80&u=0aeeb4743dd9d0bce8cb88cb4905b0146d4c713c&v=4",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "primaryLanguage": {
-        "name": "PowerShell",
-        "color": "#012456"
-      },
-      "updatedAt": "2026-11-05T01:30:53Z",
-      "contributionCounts": {
-        "commits": 5,
-        "pullRequests": 0
       }
     }
   ]
