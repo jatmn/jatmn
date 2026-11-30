@@ -3,39 +3,32 @@
   "name": "JATMN",
   "location": "SoCal",
   "websiteUrl": "http://jatmn.dev",
-  "followers": 33,
+  "followers": 34,
   "following": 12,
-  "publicRepos": 37,
-  "updatedAt": "2026-11-29T13:18:26.728Z",
+  "publicRepos": 38,
+  "updatedAt": "2026-11-30T13:21:10.080Z",
   "privacy": {
     "contributionTotalsMayIncludePrivateActivity": true,
     "repositoryDetailsArePublicOnly": true
   },
   "contributions": {
-    "totalCommitContributions": 2501,
-    "totalPullRequestContributions": 1684,
-    "totalPullRequestReviewContributions": 1444,
-    "totalIssueContributions": 544,
-    "totalRepositoriesWithContributedCommits": 31
+    "totalCommitContributions": 2802,
+    "totalPullRequestContributions": 1738,
+    "totalPullRequestReviewContributions": 1445,
+    "totalIssueContributions": 577,
+    "totalRepositoriesWithContributedCommits": 32
   },
   "contributionWindows": {
     "last30Days": {
-      "totalCommitContributions": 1351,
-      "totalPullRequestContributions": 868,
-      "totalPullRequestReviewContributions": 300,
-      "totalIssueContributions": 398,
-      "totalRepositoriesWithContributedCommits": 22
+      "totalCommitContributions": 1614,
+      "totalPullRequestContributions": 876,
+      "totalPullRequestReviewContributions": 301,
+      "totalIssueContributions": 431,
+      "totalRepositoriesWithContributedCommits": 19
     }
   },
   "contributionTrends": {
     "last60Days": [
-      {
-        "date": "2026-10-01",
-        "count": 16,
-        "commits": 2,
-        "pullRequests": 2,
-        "reviews": 0
-      },
       {
         "date": "2026-10-02",
         "count": 93,
@@ -437,27 +430,27 @@
       },
       {
         "date": "2026-11-28",
-        "count": 146,
-        "commits": 89,
+        "count": 229,
+        "commits": 174,
         "pullRequests": 35,
         "reviews": 10
       },
       {
         "date": "2026-11-29",
-        "count": 0,
-        "commits": 0,
-        "pullRequests": 0,
-        "reviews": 0
+        "count": 243,
+        "commits": 163,
+        "pullRequests": 39,
+        "reviews": 3
+      },
+      {
+        "date": "2026-11-30",
+        "count": 70,
+        "commits": 53,
+        "pullRequests": 15,
+        "reviews": 1
       }
     ],
     "last7Days": [
-      {
-        "date": "2026-11-23",
-        "count": 201,
-        "commits": 88,
-        "pullRequests": 59,
-        "reviews": 8
-      },
       {
         "date": "2026-11-24",
         "count": 157,
@@ -488,17 +481,24 @@
       },
       {
         "date": "2026-11-28",
-        "count": 146,
-        "commits": 89,
+        "count": 229,
+        "commits": 174,
         "pullRequests": 35,
         "reviews": 10
       },
       {
         "date": "2026-11-29",
-        "count": 0,
-        "commits": 0,
-        "pullRequests": 0,
-        "reviews": 0
+        "count": 243,
+        "commits": 163,
+        "pullRequests": 39,
+        "reviews": 3
+      },
+      {
+        "date": "2026-11-30",
+        "count": 70,
+        "commits": 53,
+        "pullRequests": 15,
+        "reviews": 1
       }
     ]
   },
@@ -508,33 +508,16 @@
       "nameWithOwner": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/46266943?s=80&u=86f0b5eeb3763a41da307bcff2b53c7017992713&v=4",
-      "stargazerCount": 28959,
-      "forkCount": 4116,
+      "stargazerCount": 29240,
+      "forkCount": 4151,
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
       },
-      "updatedAt": "2026-11-29T13:16:22Z",
+      "updatedAt": "2026-11-30T13:19:12Z",
       "contributionCounts": {
         "commits": 1,
         "pullRequests": 1
-      }
-    },
-    {
-      "name": "openbot",
-      "nameWithOwner": "nightly-labs/openbot",
-      "url": "https://github.com/nightly-labs/openbot",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100160810?s=80&v=4",
-      "stargazerCount": 12422,
-      "forkCount": 1200,
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "updatedAt": "2026-11-29T13:15:59Z",
-      "contributionCounts": {
-        "commits": 1,
-        "pullRequests": 2
       }
     },
     {
@@ -542,33 +525,33 @@
       "nameWithOwner": "pnpm/pnpm",
       "url": "https://github.com/pnpm/pnpm",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/21320719?s=80&v=4",
-      "stargazerCount": 37184,
-      "forkCount": 2010,
+      "stargazerCount": 37192,
+      "forkCount": 2012,
       "primaryLanguage": {
         "name": "Rust",
         "color": "#dea584"
       },
-      "updatedAt": "2026-11-29T13:14:41Z",
+      "updatedAt": "2026-11-30T13:18:54Z",
       "contributionCounts": {
         "commits": 6,
         "pullRequests": 7
       }
     },
     {
-      "name": "Cap",
-      "nameWithOwner": "CapSoftware/Cap",
-      "url": "https://github.com/CapSoftware/Cap",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/151241629?s=80&v=4",
-      "stargazerCount": 25759,
-      "forkCount": 2463,
+      "name": "openbot",
+      "nameWithOwner": "nightly-labs/openbot",
+      "url": "https://github.com/nightly-labs/openbot",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/100160810?s=80&v=4",
+      "stargazerCount": 12817,
+      "forkCount": 1230,
       "primaryLanguage": {
-        "name": "Rust",
-        "color": "#dea584"
+        "name": "TypeScript",
+        "color": "#3178c6"
       },
-      "updatedAt": "2026-11-29T12:57:43Z",
+      "updatedAt": "2026-11-30T13:18:37Z",
       "contributionCounts": {
-        "commits": 7,
-        "pullRequests": 7
+        "commits": 1,
+        "pullRequests": 2
       }
     },
     {
@@ -576,16 +559,67 @@
       "nameWithOwner": "Twigpine/openclaude",
       "url": "https://github.com/Twigpine/openclaude",
       "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/268502891?s=80&v=4",
-      "stargazerCount": 34583,
-      "forkCount": 9124,
+      "stargazerCount": 34603,
+      "forkCount": 9127,
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
       },
-      "updatedAt": "2026-11-29T11:17:04Z",
+      "updatedAt": "2026-11-30T13:18:27Z",
       "contributionCounts": {
-        "commits": 320,
+        "commits": 322,
         "pullRequests": 309
+      }
+    },
+    {
+      "name": "solidcraft",
+      "nameWithOwner": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/343519248?s=80&v=4",
+      "stargazerCount": 19239,
+      "forkCount": 2721,
+      "primaryLanguage": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "updatedAt": "2026-11-30T13:16:42Z",
+      "contributionCounts": {
+        "commits": 1,
+        "pullRequests": 1
+      }
+    },
+    {
+      "name": "Cap",
+      "nameWithOwner": "CapSoftware/Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/151241629?s=80&v=4",
+      "stargazerCount": 25805,
+      "forkCount": 2470,
+      "primaryLanguage": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "updatedAt": "2026-11-30T13:01:59Z",
+      "contributionCounts": {
+        "commits": 7,
+        "pullRequests": 7
+      }
+    },
+    {
+      "name": "openrecall",
+      "nameWithOwner": "Twigpine/openrecall",
+      "url": "https://github.com/Twigpine/openrecall",
+      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/268502891?s=80&v=4",
+      "stargazerCount": 73,
+      "forkCount": 15,
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "updatedAt": "2026-11-30T07:52:03Z",
+      "contributionCounts": {
+        "commits": 3,
+        "pullRequests": 4
       }
     },
     {
@@ -599,7 +633,7 @@
         "name": "Go",
         "color": "#00ADD8"
       },
-      "updatedAt": "2026-11-28T23:31:40Z",
+      "updatedAt": "2026-11-30T06:25:29Z",
       "contributionCounts": {
         "commits": 14,
         "pullRequests": 21
@@ -618,8 +652,8 @@
       },
       "updatedAt": "2026-11-28T19:16:06Z",
       "contributionCounts": {
-        "commits": 86,
-        "pullRequests": 35
+        "commits": 351,
+        "pullRequests": 65
       }
     },
     {
@@ -686,8 +720,8 @@
       },
       "updatedAt": "2026-11-12T05:30:42Z",
       "contributionCounts": {
-        "commits": 660,
-        "pullRequests": 644
+        "commits": 681,
+        "pullRequests": 665
       }
     },
     {
@@ -807,40 +841,6 @@
       "contributionCounts": {
         "commits": 46,
         "pullRequests": 27
-      }
-    },
-    {
-      "name": "Yuoki-Factorio-2.x",
-      "nameWithOwner": "jatmn/Yuoki-Factorio-2.x",
-      "url": "https://github.com/jatmn/Yuoki-Factorio-2.x",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/12479882?s=80&u=0aeeb4743dd9d0bce8cb88cb4905b0146d4c713c&v=4",
-      "stargazerCount": 1,
-      "forkCount": 4,
-      "primaryLanguage": {
-        "name": "Lua",
-        "color": "#000080"
-      },
-      "updatedAt": "2026-11-08T00:26:28Z",
-      "contributionCounts": {
-        "commits": 0,
-        "pullRequests": 22
-      }
-    },
-    {
-      "name": "openrecall",
-      "nameWithOwner": "Twigpine/openrecall",
-      "url": "https://github.com/Twigpine/openrecall",
-      "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/268502891?s=80&v=4",
-      "stargazerCount": 69,
-      "forkCount": 15,
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "updatedAt": "2026-11-07T01:18:45Z",
-      "contributionCounts": {
-        "commits": 3,
-        "pullRequests": 4
       }
     }
   ]
