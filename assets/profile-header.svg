@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">JATMN — Build. Review. Repeat.</title>
-  <desc id="desc">A sky-blue header with dark-blue lettering and soft-orange geometric paths. Build. Review. Repeat. I ask, Why?</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="960" y2="280" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91D0F7"/>
-      <stop offset="1" stop-color="#C7E8FF"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="48" y1="0" x2="912" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#246493"/>
-      <stop offset="1" stop-color="#FFC18F"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#245B83" stroke-opacity="0.06"/>
-    </pattern>
-    <clipPath id="frame"><rect width="960" height="280" rx="16"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="960" height="280" fill="url(#background)"/>
-    <rect width="960" height="280" fill="url(#grid)"/>
-    <path d="M48 1H912" stroke="url(#accent)" stroke-width="2"/>
-    <g stroke-width="2">
-      <path d="M724 0V56L780 112V168L892 280" stroke="#D98643" stroke-opacity="0.65"/>
-      <path d="M960 56H868L812 112V208L740 280" stroke="#246493" stroke-opacity="0.45"/>
-      <path d="M960 208H900L868 176V112L924 56V0" stroke="#D98643" stroke-opacity="0.45"/>
-      <rect x="736" y="92" width="88" height="88" rx="18" fill="#E9F6FF" stroke="#246493" stroke-opacity="0.6"/>
-      <path d="M768 120L752 136L768 152M792 120L808 136L792 152" stroke="#246493" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="812" cy="208" r="5" fill="#246493" stroke="#E9F6FF"/>
-      <circle cx="868" cy="56" r="5" fill="#FFC18F" stroke="#E9F6FF"/>
-    </g>
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="48" y="53" fill="#246493" font-size="13" font-weight="600" letter-spacing="3">OPEN SOURCE / SOCAL</text>
-      <text x="44" y="139" fill="#153F66" font-size="76" font-weight="750" letter-spacing="-3">JATMN<tspan fill="#FFC18F">.</tspan></text>
-      <text x="48" y="186" fill="#234F74" font-size="27" font-weight="500">Build. Review. Repeat.</text>
-      <text x="48" y="234" fill="#365F7D" font-size="19" font-style="italic">I ask, Why?</text>
-    </g>
-  </g>
+<svg width="840" height="200" viewBox="0 0 840 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">JATMN — Software engineer · open-source maintainer</title>
+  <desc id="desc">JATMN, Software engineer · open-source maintainer. Coding agents, Discord tooling, 3D printing, Factorio mods. 338 merged pull requests in other people's public repositories and 1,041 pull requests reviewed. Southern California.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .card { fill: #f6f8fa; stroke: #d1d9e0; }
+    .edge { stroke: #d1d9e0; }
+    .fg { fill: #1f2328; }
+    .mu { fill: #59636e; }
+    .fa { fill: #818b98; }
+    .ac { fill: #0969da; } .pu { fill: #8250df; } .gr { fill: #1a7f37; }
+    .acs { stroke: #0969da; } .pus { stroke: #8250df; } .grs { stroke: #1a7f37; }
+    .a0 { fill: #0969da; } .a1 { fill: #8250df; } .a2 { fill: #bf8700; } .a3 { fill: #1a7f37; } .a4 { fill: #59636e; } .a5 { fill: #afb8c1; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #151b23; stroke: #3d444d; }
+      .edge { stroke: #3d444d; }
+      .fg { fill: #f0f6fc; }
+      .mu { fill: #9198a1; }
+      .fa { fill: #656c76; }
+      .ac { fill: #4493f8; } .pu { fill: #ab7df8; } .gr { fill: #3fb950; }
+      .acs { stroke: #4493f8; } .pus { stroke: #ab7df8; } .grs { stroke: #3fb950; }
+      .a0 { fill: #4493f8; } .a1 { fill: #ab7df8; } .a2 { fill: #d29922; } .a3 { fill: #3fb950; } .a4 { fill: #9198a1; } .a5 { fill: #656c76; }
+    }
+  </style>
+  <clipPath id="frame"><rect width="840" height="200" rx="8"/></clipPath>
+  <rect class="card" x=".5" y=".5" width="839" height="199" rx="8"/>
+  <rect class="ac" clip-path="url(#frame)" width="4" height="200"/>
+  <text class="fg" x="40" y="76" font-size="46" font-weight="600" letter-spacing="-1">JATMN</text>
+  <text class="fg" x="40" y="108" font-size="18" opacity=".85">Software engineer · open-source maintainer</text>
+  <text class="mu" x="40" y="154" font-size="11.5" letter-spacing="1.5">CODING AGENTS  ·  DISCORD TOOLING  ·  3D PRINTING  ·  FACTORIO MODS</text>
+  <line class="edge" x1="560" y1="36" x2="560" y2="164"/>
+  <text class="fg" x="588" y="62" font-size="22" font-weight="600">338</text>
+  <text class="mu" x="588" y="81" font-size="12.5">merged PRs in other people's repos</text>
+  <text class="fg" x="588" y="110" font-size="22" font-weight="600">1,041</text>
+  <text class="mu" x="588" y="129" font-size="12.5">pull requests reviewed</text>
+  <text class="fg" x="588" y="158" font-size="16" font-weight="600">Southern California</text>
+  <text class="mu" x="588" y="177" font-size="12.5">jatmn.dev</text>
 </svg>
