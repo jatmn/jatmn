@@ -1,0 +1,57 @@
+<svg width="840" height="200" viewBox="0 0 840 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Where my time goes</title>
+  <desc id="desc">Share of public contributions in the past year: Coding agents &amp; AI tooling 40%, jModGuard 30%, 3D printing 11%, Games &amp; Factorio mods 11%, CI &amp; developer infra 8%.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .card { fill: #f6f8fa; stroke: #d1d9e0; }
+    .edge { stroke: #d1d9e0; }
+    .fg { fill: #1f2328; }
+    .mu { fill: #59636e; }
+    .fa { fill: #818b98; }
+    .ac { fill: #0969da; } .pu { fill: #8250df; } .gr { fill: #1a7f37; }
+    .acs { stroke: #0969da; } .pus { stroke: #8250df; } .grs { stroke: #1a7f37; }
+    .a0 { fill: #0969da; } .a1 { fill: #8250df; } .a2 { fill: #bf8700; } .a3 { fill: #1a7f37; } .a4 { fill: #59636e; } .a5 { fill: #afb8c1; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #151b23; stroke: #3d444d; }
+      .edge { stroke: #3d444d; }
+      .fg { fill: #f0f6fc; }
+      .mu { fill: #9198a1; }
+      .fa { fill: #656c76; }
+      .ac { fill: #4493f8; } .pu { fill: #ab7df8; } .gr { fill: #3fb950; }
+      .acs { stroke: #4493f8; } .pus { stroke: #ab7df8; } .grs { stroke: #3fb950; }
+      .a0 { fill: #4493f8; } .a1 { fill: #ab7df8; } .a2 { fill: #d29922; } .a3 { fill: #3fb950; } .a4 { fill: #9198a1; } .a5 { fill: #656c76; }
+    }
+  </style>
+  <clipPath id="bar"><rect width="840" height="18" rx="5"/></clipPath>
+  <g clip-path="url(#bar)"><rect class="a0" x="0" y="0" width="330.64" height="18"/><rect class="a1" x="332.64" y="0" width="250.84" height="18"/><rect class="a2" x="585.48" y="0" width="92.92" height="18"/><rect class="a3" x="680.4" y="0" width="89.56" height="18"/><rect class="a4" x="771.96" y="0" width="68.04" height="18"/></g>
+  <g transform="translate(0 50)">
+    <rect class="a0" y="-10" width="12" height="12" rx="3"/>
+    <text class="fg" x="22" font-size="14.5" font-weight="600">Coding agents &amp; AI tooling</text>
+    <text class="fg" x="290" font-size="14.5" font-weight="600" text-anchor="end">40%</text>
+    <text class="mu" x="316" font-size="13.5">openclaude · JiStats · zero · node · Codex-warp</text>
+  </g>
+  <g transform="translate(0 82)">
+    <rect class="a1" y="-10" width="12" height="12" rx="3"/>
+    <text class="fg" x="22" font-size="14.5" font-weight="600">jModGuard</text>
+    <text class="fg" x="290" font-size="14.5" font-weight="600" text-anchor="end">30%</text>
+    <text class="mu" x="316" font-size="13.5">Discord moderation bot (Rust)</text>
+  </g>
+  <g transform="translate(0 114)">
+    <rect class="a2" y="-10" width="12" height="12" rx="3"/>
+    <text class="fg" x="22" font-size="14.5" font-weight="600">3D printing</text>
+    <text class="fg" x="290" font-size="14.5" font-weight="600" text-anchor="end">11%</text>
+    <text class="mu" x="316" font-size="13.5">Deneb · CuraEngine</text>
+  </g>
+  <g transform="translate(0 146)">
+    <rect class="a3" y="-10" width="12" height="12" rx="3"/>
+    <text class="fg" x="22" font-size="14.5" font-weight="600">Games &amp; Factorio mods</text>
+    <text class="fg" x="290" font-size="14.5" font-weight="600" text-anchor="end">11%</text>
+    <text class="mu" x="316" font-size="13.5">Yuoki Industries · Jat'z Distribution · Neon Convoy</text>
+  </g>
+  <g transform="translate(0 178)">
+    <rect class="a4" y="-10" width="12" height="12" rx="3"/>
+    <text class="fg" x="22" font-size="14.5" font-weight="600">CI &amp; developer infra</text>
+    <text class="fg" x="290" font-size="14.5" font-weight="600" text-anchor="end">8%</text>
+    <text class="mu" x="316" font-size="13.5">MagicKites · Cap · pnpm</text>
+  </g>
+</svg>
