@@ -6,7 +6,7 @@ export const header = {
   title: "Software engineer · open-source maintainer",
   tags: ["Coding agents", "Discord tooling", "3D printing", "Factorio mods"],
   location: "Southern California",
-  website: "jat.mn",
+  website: "jatmn.dev",
 };
 
 // Owners whose repositories are never featured or counted.

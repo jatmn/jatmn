@@ -2,7 +2,7 @@
 
 👋 Hey, I’m JATMN, a software engineer in SoCal 🌴. Most of my open-source time goes to **coding agents**: I help maintain [Twigpine](https://github.com/Twigpine)’s [OpenClaude](https://github.com/Twigpine/openclaude), [Zero](https://github.com/Twigpine/zero), and [Node](https://github.com/Twigpine/node), writing features and fixes and reviewing a steady stream of community PRs. Next is [**jModGuard**](https://github.com/jatmn/jModGuard), my Discord moderation bot in Rust. The rest goes to 🖨️ [Deneb](https://github.com/jatmn/Deneb) firmware for UltiMaker printers and 🏭 Factorio mods, including keeping the Yuoki Industries suite running on Factorio 2.1.
 
-🌐 [jat.mn](https://jat.mn) &nbsp;·&nbsp; 🦋 [Bluesky](https://bsky.app/profile/jat.mn) &nbsp;·&nbsp; 𝕏 [@THEJATMN](https://twitter.com/THEJATMN) &nbsp;·&nbsp; ☕ [Ko-fi](https://ko-fi.com/jatmn)
+🌐 [jatmn.dev](https://jatmn.dev) &nbsp;·&nbsp; 🦋 [Bluesky](https://bsky.app/profile/jat.mn) &nbsp;·&nbsp; 𝕏 [@THEJATMN](https://twitter.com/THEJATMN) &nbsp;·&nbsp; ☕ [Ko-fi](https://ko-fi.com/jatmn)
 
 ## 🧭 Where my time goes
 
