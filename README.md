@@ -16,13 +16,13 @@
 | Repository | Authored | Reviews |
 | :--- | ---: | ---: |
 | [`Twigpine/openclaude`](https://github.com/Twigpine/openclaude)<br><sub>Maintainer · Provider shims, background sessions, context management, MCP</sub> | [298 merged ↗](https://github.com/Twigpine/openclaude/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | [584 reviewed ↗](https://github.com/Twigpine/openclaude/pulls?q=is%3Apr+reviewed-by%3Ajatmn+-author%3Ajatmn) |
-| [`Twigpine/node`](https://github.com/Twigpine/node)<br><sub>Maintainer · Security and dependency fixes, issue-ID hardening, scoped CI</sub> | [8 merged ↗](https://github.com/Twigpine/node/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | [234 reviewed ↗](https://github.com/Twigpine/node/pulls?q=is%3Apr+reviewed-by%3Ajatmn+-author%3Ajatmn) |
+| [`Twigpine/node`](https://github.com/Twigpine/node)<br><sub>Maintainer · Security and dependency fixes, issue-ID hardening, scoped CI</sub> | [8 merged ↗](https://github.com/Twigpine/node/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | [237 reviewed ↗](https://github.com/Twigpine/node/pulls?q=is%3Apr+reviewed-by%3Ajatmn+-author%3Ajatmn) |
 | [`Twigpine/zero`](https://github.com/Twigpine/zero)<br><sub>Maintainer · Durable memory tool, web search and fetch backends, TUI speed</sub> | [12 merged ↗](https://github.com/Twigpine/zero/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | [223 reviewed ↗](https://github.com/Twigpine/zero/pulls?q=is%3Apr+reviewed-by%3Ajatmn+-author%3Ajatmn) |
 | [`CapSoftware/Cap`](https://github.com/CapSoftware/Cap)<br><sub>Contributor · Linux HiDPI overlays, GIF output, GPUI compositing</sub> | [6 merged ↗](https://github.com/CapSoftware/Cap/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | — |
 | [`pnpm/pnpm`](https://github.com/pnpm/pnpm)<br><sub>Contributor · Windows shims, workspace install speed, registry caching</sub> | [6 merged ↗](https://github.com/pnpm/pnpm/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | — |
-| [`Twigpine/openrecall`](https://github.com/Twigpine/openrecall)<br><sub>Contributor · Keeping service keys out of CLI output, code-scanning fixes</sub> | [3 merged ↗](https://github.com/Twigpine/openrecall/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | — |
+| [`Twigpine/openrecall`](https://github.com/Twigpine/openrecall)<br><sub>Contributor · Keeping service keys out of CLI output, code-scanning fixes</sub> | [4 merged ↗](https://github.com/Twigpine/openrecall/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) | — |
 
-<sub>Also: [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [MnHebi/Yuoki-Tech-Tree-Extra-Vanilla](https://github.com/MnHebi/Yuoki-Tech-Tree-Extra-Vanilla/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [nightly-labs/openbot](https://github.com/nightly-labs/openbot/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [Ultimaker/CuraEngine](https://github.com/Ultimaker/CuraEngine/pulls?q=is%3Apr+author%3Ajatmn) (11 open PRs) · [pnpm/codemod](https://github.com/pnpm/codemod/pulls?q=is%3Apr+author%3Ajatmn) (1 open PR) · [all merged PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn+is%3Apublic+-user%3Ajatmn+-user%3Atechbreww+-user%3Ajoeltelling)</sub>
+<sub>Also: [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [MnHebi/Yuoki-Tech-Tree-Extra-Vanilla](https://github.com/MnHebi/Yuoki-Tech-Tree-Extra-Vanilla/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [nightly-labs/openbot](https://github.com/nightly-labs/openbot/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn) (1 merged) · [Ultimaker/CuraEngine](https://github.com/Ultimaker/CuraEngine/pulls?q=is%3Apr+author%3Ajatmn) (11 open PRs) · [pnpm/codemod](https://github.com/pnpm/codemod/pulls?q=is%3Apr+author%3Ajatmn) (1 open PR) · [all merged PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn+is%3Apublic+-user%3Ajatmn+-user%3Atechbreww+-user%3Ajoeltelling)</sub>
 <!-- profile:upstream:end -->
 
 ## 🛠️ My projects
@@ -70,5 +70,5 @@ I maintain the **Yuoki Industries** suite by [YuokiTani](https://mods.factorio.c
 ![Commits, pull requests, and reviews over the last 30 and 60 days](./assets/profile-metrics.svg)
 
 <!-- profile:activity:start -->
-<sub>Updated Dec 1, 2026 · totals may include private activity; only public repositories are named.</sub>
+<sub>Updated Dec 2, 2026 · totals may include private activity; only public repositories are named.</sub>
 <!-- profile:activity:end -->

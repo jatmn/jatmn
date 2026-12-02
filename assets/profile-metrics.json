@@ -3,115 +3,115 @@
   "name": "JATMN",
   "location": "SoCal",
   "websiteUrl": "http://jatmn.dev",
-  "followers": 34,
+  "followers": 35,
   "following": 12,
   "publicRepos": 38,
-  "updatedAt": "2026-12-02T04:10:26.538Z",
+  "updatedAt": "2026-12-02T13:25:17.893Z",
   "privacy": {
     "contributionTotalsMayIncludePrivateActivity": true,
     "repositoryDetailsArePublicOnly": true
   },
   "contributions": {
-    "totalCommitContributions": 2886,
-    "totalPullRequestContributions": 1775,
-    "totalPullRequestReviewContributions": 1472,
+    "totalCommitContributions": 2891,
+    "totalPullRequestContributions": 1782,
+    "totalPullRequestReviewContributions": 1475,
     "totalIssueContributions": 590,
     "totalRepositoriesWithContributedCommits": 32
   },
   "contributionWindows": {
     "last30Days": {
-      "totalCommitContributions": 1653,
-      "totalPullRequestContributions": 866,
-      "totalPullRequestReviewContributions": 293,
+      "totalCommitContributions": 1657,
+      "totalPullRequestContributions": 873,
+      "totalPullRequestReviewContributions": 301,
       "totalIssueContributions": 408,
-      "totalRepositoriesWithContributedCommits": 19
+      "totalRepositoriesWithContributedCommits": 20
     }
   },
   "contributionTrends": {
     "last60Days": [
       {
         "date": "2026-10-04",
-        "count": 38,
+        "count": 40,
         "commits": 9,
         "pullRequests": 8,
-        "reviews": 7
+        "reviews": 9
       },
       {
         "date": "2026-10-05",
-        "count": 21,
+        "count": 22,
         "commits": 6,
         "pullRequests": 9,
-        "reviews": 2
+        "reviews": 3
       },
       {
         "date": "2026-10-06",
-        "count": 6,
+        "count": 5,
         "commits": 4,
         "pullRequests": 1,
         "reviews": 0
       },
       {
         "date": "2026-10-07",
-        "count": 37,
+        "count": 38,
         "commits": 24,
         "pullRequests": 11,
         "reviews": 0
       },
       {
         "date": "2026-10-08",
-        "count": 92,
+        "count": 83,
         "commits": 36,
         "pullRequests": 37,
-        "reviews": 9
+        "reviews": 0
       },
       {
         "date": "2026-10-09",
-        "count": 41,
+        "count": 45,
         "commits": 14,
         "pullRequests": 13,
-        "reviews": 9
+        "reviews": 10
       },
       {
         "date": "2026-10-10",
-        "count": 56,
+        "count": 59,
         "commits": 9,
         "pullRequests": 8,
         "reviews": 11
       },
       {
         "date": "2026-10-11",
-        "count": 50,
+        "count": 51,
         "commits": 15,
         "pullRequests": 13,
-        "reviews": 6
+        "reviews": 8
       },
       {
         "date": "2026-10-12",
         "count": 27,
         "commits": 11,
         "pullRequests": 13,
-        "reviews": 2
+        "reviews": 0
       },
       {
         "date": "2026-10-13",
-        "count": 96,
+        "count": 87,
         "commits": 26,
         "pullRequests": 31,
-        "reviews": 24
+        "reviews": 16
       },
       {
         "date": "2026-10-14",
-        "count": 49,
+        "count": 58,
         "commits": 18,
         "pullRequests": 18,
-        "reviews": 13
+        "reviews": 18
       },
       {
         "date": "2026-10-15",
-        "count": 20,
+        "count": 21,
         "commits": 8,
         "pullRequests": 5,
-        "reviews": 5
+        "reviews": 6
       },
       {
         "date": "2026-10-16",
@@ -150,31 +150,31 @@
       },
       {
         "date": "2026-10-21",
-        "count": 78,
+        "count": 67,
         "commits": 25,
         "pullRequests": 26,
-        "reviews": 28
+        "reviews": 17
       },
       {
         "date": "2026-10-22",
-        "count": 45,
+        "count": 51,
         "commits": 14,
         "pullRequests": 14,
-        "reviews": 16
+        "reviews": 22
       },
       {
         "date": "2026-10-23",
-        "count": 97,
+        "count": 94,
         "commits": 31,
         "pullRequests": 34,
-        "reviews": 27
+        "reviews": 24
       },
       {
         "date": "2026-10-24",
-        "count": 124,
+        "count": 126,
         "commits": 40,
         "pullRequests": 41,
-        "reviews": 40
+        "reviews": 42
       },
       {
         "date": "2026-10-25",
@@ -185,31 +185,31 @@
       },
       {
         "date": "2026-10-26",
-        "count": 26,
+        "count": 31,
         "commits": 15,
         "pullRequests": 8,
-        "reviews": 2
+        "reviews": 6
       },
       {
         "date": "2026-10-27",
-        "count": 58,
+        "count": 59,
         "commits": 22,
         "pullRequests": 33,
-        "reviews": 7
+        "reviews": 8
       },
       {
         "date": "2026-10-28",
-        "count": 16,
+        "count": 15,
         "commits": 8,
         "pullRequests": 6,
-        "reviews": 2
+        "reviews": 1
       },
       {
         "date": "2026-10-29",
-        "count": 32,
+        "count": 31,
         "commits": 9,
         "pullRequests": 8,
-        "reviews": 5
+        "reviews": 6
       },
       {
         "date": "2026-10-30",
@@ -220,136 +220,136 @@
       },
       {
         "date": "2026-10-31",
-        "count": 88,
+        "count": 90,
         "commits": 38,
         "pullRequests": 46,
         "reviews": 0
       },
       {
         "date": "2026-11-01",
-        "count": 111,
+        "count": 96,
         "commits": 23,
         "pullRequests": 26,
-        "reviews": 14
+        "reviews": 0
       },
       {
         "date": "2026-11-02",
-        "count": 96,
+        "count": 106,
         "commits": 23,
         "pullRequests": 21,
-        "reviews": 23
+        "reviews": 31
       },
       {
         "date": "2026-11-03",
-        "count": 91,
+        "count": 93,
         "commits": 26,
         "pullRequests": 28,
-        "reviews": 8
+        "reviews": 10
       },
       {
         "date": "2026-11-04",
-        "count": 90,
+        "count": 87,
         "commits": 35,
         "pullRequests": 33,
-        "reviews": 9
+        "reviews": 10
       },
       {
         "date": "2026-11-05",
-        "count": 39,
+        "count": 41,
         "commits": 17,
         "pullRequests": 13,
-        "reviews": 7
+        "reviews": 5
       },
       {
         "date": "2026-11-06",
-        "count": 66,
+        "count": 64,
         "commits": 21,
         "pullRequests": 18,
         "reviews": 14
       },
       {
         "date": "2026-11-07",
-        "count": 86,
+        "count": 82,
         "commits": 31,
         "pullRequests": 30,
-        "reviews": 24
+        "reviews": 17
       },
       {
         "date": "2026-11-08",
-        "count": 26,
+        "count": 36,
         "commits": 13,
         "pullRequests": 9,
-        "reviews": 6
+        "reviews": 16
       },
       {
         "date": "2026-11-09",
-        "count": 101,
+        "count": 92,
         "commits": 17,
         "pullRequests": 24,
-        "reviews": 37
+        "reviews": 27
       },
       {
         "date": "2026-11-10",
-        "count": 83,
+        "count": 91,
         "commits": 23,
         "pullRequests": 18,
-        "reviews": 26
+        "reviews": 33
       },
       {
         "date": "2026-11-11",
-        "count": 108,
+        "count": 109,
         "commits": 32,
         "pullRequests": 31,
-        "reviews": 10
+        "reviews": 12
       },
       {
         "date": "2026-11-12",
-        "count": 109,
+        "count": 100,
         "commits": 23,
         "pullRequests": 20,
-        "reviews": 19
+        "reviews": 12
       },
       {
         "date": "2026-11-13",
-        "count": 48,
+        "count": 55,
         "commits": 9,
+        "pullRequests": 14,
+        "reviews": 22
+      },
+      {
+        "date": "2026-11-14",
+        "count": 30,
+        "commits": 11,
+        "pullRequests": 8,
+        "reviews": 3
+      },
+      {
+        "date": "2026-11-15",
+        "count": 37,
+        "commits": 11,
+        "pullRequests": 11,
+        "reviews": 4
+      },
+      {
+        "date": "2026-11-16",
+        "count": 33,
+        "commits": 9,
+        "pullRequests": 8,
+        "reviews": 16
+      },
+      {
+        "date": "2026-11-17",
+        "count": 98,
+        "commits": 15,
         "pullRequests": 14,
         "reviews": 15
       },
       {
-        "date": "2026-11-14",
-        "count": 28,
-        "commits": 11,
-        "pullRequests": 8,
-        "reviews": 0
-      },
-      {
-        "date": "2026-11-15",
-        "count": 44,
-        "commits": 11,
-        "pullRequests": 11,
-        "reviews": 14
-      },
-      {
-        "date": "2026-11-16",
-        "count": 32,
-        "commits": 9,
-        "pullRequests": 8,
-        "reviews": 12
-      },
-      {
-        "date": "2026-11-17",
-        "count": 105,
-        "commits": 15,
-        "pullRequests": 14,
-        "reviews": 21
-      },
-      {
         "date": "2026-11-18",
-        "count": 94,
+        "count": 107,
         "commits": 27,
         "pullRequests": 33,
-        "reviews": 20
+        "reviews": 31
       },
       {
         "date": "2026-11-19",
@@ -360,145 +360,145 @@
       },
       {
         "date": "2026-11-20",
-        "count": 131,
+        "count": 129,
         "commits": 63,
         "pullRequests": 37,
-        "reviews": 10
+        "reviews": 7
       },
       {
         "date": "2026-11-21",
-        "count": 103,
+        "count": 105,
         "commits": 42,
         "pullRequests": 21,
-        "reviews": 5
-      },
-      {
-        "date": "2026-11-22",
-        "count": 292,
-        "commits": 210,
-        "pullRequests": 77,
         "reviews": 6
       },
       {
+        "date": "2026-11-22",
+        "count": 289,
+        "commits": 210,
+        "pullRequests": 77,
+        "reviews": 4
+      },
+      {
         "date": "2026-11-23",
-        "count": 198,
+        "count": 201,
         "commits": 88,
         "pullRequests": 59,
-        "reviews": 5
-      },
-      {
-        "date": "2026-11-24",
-        "count": 168,
-        "commits": 20,
-        "pullRequests": 18,
-        "reviews": 18
-      },
-      {
-        "date": "2026-11-25",
-        "count": 221,
-        "commits": 92,
-        "pullRequests": 96,
-        "reviews": 5
-      },
-      {
-        "date": "2026-11-26",
-        "count": 367,
-        "commits": 231,
-        "pullRequests": 73,
         "reviews": 8
       },
       {
+        "date": "2026-11-24",
+        "count": 157,
+        "commits": 20,
+        "pullRequests": 18,
+        "reviews": 9
+      },
+      {
+        "date": "2026-11-25",
+        "count": 232,
+        "commits": 92,
+        "pullRequests": 96,
+        "reviews": 16
+      },
+      {
+        "date": "2026-11-26",
+        "count": 361,
+        "commits": 231,
+        "pullRequests": 73,
+        "reviews": 1
+      },
+      {
         "date": "2026-11-27",
-        "count": 171,
+        "count": 176,
         "commits": 90,
         "pullRequests": 29,
-        "reviews": 17
+        "reviews": 23
       },
       {
         "date": "2026-11-28",
-        "count": 228,
+        "count": 229,
         "commits": 174,
         "pullRequests": 35,
         "reviews": 10
       },
       {
         "date": "2026-11-29",
-        "count": 245,
+        "count": 243,
         "commits": 163,
         "pullRequests": 39,
         "reviews": 3
       },
       {
         "date": "2026-11-30",
-        "count": 160,
+        "count": 149,
         "commits": 97,
         "pullRequests": 36,
-        "reviews": 24
+        "reviews": 10
       },
       {
         "date": "2026-12-01",
-        "count": 76,
-        "commits": 40,
-        "pullRequests": 16,
-        "reviews": 6
+        "count": 98,
+        "commits": 44,
+        "pullRequests": 23,
+        "reviews": 18
       },
       {
         "date": "2026-12-02",
-        "count": 1,
+        "count": 6,
         "commits": 1,
         "pullRequests": 0,
-        "reviews": 0
+        "reviews": 5
       }
     ],
     "last7Days": [
       {
         "date": "2026-11-26",
-        "count": 367,
+        "count": 361,
         "commits": 231,
         "pullRequests": 73,
-        "reviews": 8
+        "reviews": 1
       },
       {
         "date": "2026-11-27",
-        "count": 171,
+        "count": 176,
         "commits": 90,
         "pullRequests": 29,
-        "reviews": 17
+        "reviews": 23
       },
       {
         "date": "2026-11-28",
-        "count": 228,
+        "count": 229,
         "commits": 174,
         "pullRequests": 35,
         "reviews": 10
       },
       {
         "date": "2026-11-29",
-        "count": 245,
+        "count": 243,
         "commits": 163,
         "pullRequests": 39,
         "reviews": 3
       },
       {
         "date": "2026-11-30",
-        "count": 160,
+        "count": 149,
         "commits": 97,
         "pullRequests": 36,
-        "reviews": 24
+        "reviews": 10
       },
       {
         "date": "2026-12-01",
-        "count": 76,
-        "commits": 40,
-        "pullRequests": 16,
-        "reviews": 6
+        "count": 98,
+        "commits": 44,
+        "pullRequests": 23,
+        "reviews": 18
       },
       {
         "date": "2026-12-02",
-        "count": 1,
+        "count": 6,
         "commits": 1,
         "pullRequests": 0,
-        "reviews": 0
+        "reviews": 5
       }
     ]
   },
@@ -508,7 +508,7 @@
       "colorIndex": 0,
       "label": "Coding agents & AI tooling",
       "percent": 39.6,
-      "contributions": 2649,
+      "contributions": 2655,
       "note": "openclaude · JiStats · zero · node · Codex-warp"
     },
     {
@@ -516,7 +516,7 @@
       "colorIndex": 1,
       "label": "jModGuard",
       "percent": 30.1,
-      "contributions": 2014,
+      "contributions": 2020,
       "note": "Discord moderation bot (Rust)"
     },
     {
@@ -531,7 +531,7 @@
       "key": "games",
       "colorIndex": 3,
       "label": "Games & Factorio mods",
-      "percent": 10.9,
+      "percent": 10.8,
       "contributions": 726,
       "note": "Yuoki Industries · Jat'z Distribution · Neon Convoy"
     },
@@ -546,8 +546,8 @@
   ],
   "upstream": {
     "totals": {
-      "merged": 338,
-      "reviewed": 1041
+      "merged": 339,
+      "reviewed": 1044
     },
     "featured": [
       {
@@ -565,7 +565,7 @@
         "role": "Maintainer",
         "focus": "Security and dependency fixes, issue-ID hardening, scoped CI",
         "merged": 8,
-        "reviewed": 234,
+        "reviewed": 237,
         "open": 2
       },
       {
@@ -600,12 +600,21 @@
         "url": "https://github.com/Twigpine/openrecall",
         "role": "Contributor",
         "focus": "Keeping service keys out of CLI output, code-scanning fixes",
-        "merged": 3,
+        "merged": 4,
         "reviewed": 0,
-        "open": 1
+        "open": 0
       }
     ],
     "also": [
+      {
+        "nameWithOwner": "milind-soni/OpenMausBot",
+        "url": "https://github.com/milind-soni/OpenMausBot",
+        "role": "Contributor",
+        "focus": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+        "merged": 1,
+        "reviewed": 0,
+        "open": 1
+      },
       {
         "nameWithOwner": "tangency-labs/solidcraft",
         "url": "https://github.com/tangency-labs/solidcraft",
@@ -614,15 +623,6 @@
         "merged": 1,
         "reviewed": 0,
         "open": 1
-      },
-      {
-        "nameWithOwner": "milind-soni/OpenMausBot",
-        "url": "https://github.com/milind-soni/OpenMausBot",
-        "role": "Contributor",
-        "focus": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-        "merged": 1,
-        "reviewed": 0,
-        "open": 0
       },
       {
         "nameWithOwner": "MnHebi/Yuoki-Tech-Tree-Extra-Vanilla",
@@ -670,7 +670,7 @@
       "emoji": "🛡️",
       "about": "Discord moderation bot with tunable automod and a multi-server WebUI, deployed on Bunny.net.",
       "commits": 712,
-      "contributionsPastYear": 2014,
+      "contributionsPastYear": 2020,
       "release": {
         "tagName": "v0.2.3",
         "url": "https://github.com/jatmn/jModGuard/releases/tag/v0.2.3"

@@ -23,7 +23,7 @@
     }
   </style>
   <clipPath id="bar"><rect width="840" height="18" rx="5"/></clipPath>
-  <g clip-path="url(#bar)"><rect class="a0" x="0" y="0" width="330.64" height="18"/><rect class="a1" x="332.64" y="0" width="250.84" height="18"/><rect class="a2" x="585.48" y="0" width="92.92" height="18"/><rect class="a3" x="680.4" y="0" width="89.56" height="18"/><rect class="a4" x="771.96" y="0" width="68.04" height="18"/></g>
+  <g clip-path="url(#bar)"><rect class="a0" x="0" y="0" width="330.64" height="18"/><rect class="a1" x="332.64" y="0" width="250.84" height="18"/><rect class="a2" x="585.48" y="0" width="92.92" height="18"/><rect class="a3" x="680.4" y="0" width="88.72" height="18"/><rect class="a4" x="771.12" y="0" width="68.88" height="18"/></g>
   <g transform="translate(0 50)">
     <rect class="a0" y="-10" width="12" height="12" rx="3"/>
     <text class="fg" x="22" font-size="14.5" font-weight="600">Coding agents &amp; AI tooling</text>
