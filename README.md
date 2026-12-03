@@ -34,7 +34,7 @@
 <!-- profile:projects:start -->
 | Repository | Activity | Commits | Latest |
 | :--- | :---: | ---: | ---: |
-| 🛡️ [`jModGuard`](https://github.com/jatmn/jModGuard)<br><sub>Discord moderation bot with tunable automod and a multi-server WebUI, deployed on Bunny.net.</sub> | <img src="./assets/bars/led-purple-10.svg" width="78" height="9" alt="723 commits"> | 723 | [v0.2.3](https://github.com/jatmn/jModGuard/releases/tag/v0.2.3) |
+| 🛡️ [`jModGuard`](https://github.com/jatmn/jModGuard)<br><sub>Discord moderation bot with tunable automod and a multi-server WebUI, deployed on Bunny.net.</sub> | <img src="./assets/bars/led-purple-10.svg" width="78" height="9" alt="723 commits"> | 723 | [v0.2.4](https://github.com/jatmn/jModGuard/releases/tag/v0.2.4) |
 | 🖨️ [`Deneb`](https://github.com/jatmn/Deneb)<br><sub>Community firmware mod for the UltiMaker 2+ Connect: local-first, faster, safety-preserving.</sub> | <img src="./assets/bars/led-amber-8.svg" width="78" height="9" alt="609 commits"> | 609 | [site ↗](https://Deneb3D.dev) |
 | 🪁 [`MagicKites`](https://github.com/jatmn/MagicKites)<br><sub>Self-hosted Buildkite agents on Bunny Magic Containers</sub> | <img src="./assets/bars/led-slate-5.svg" width="78" height="9" alt="397 commits"> | 397 | — |
 | 📊 [`JiStats`](https://github.com/jatmn/JiStats)<br><sub>Windows desktop app for tracking AI usage and quotas</sub> | <img src="./assets/bars/led-blue-4.svg" width="78" height="9" alt="291 commits"> | 291 | [site ↗](https://jistats.app) |
@@ -70,5 +70,5 @@ I maintain the **Yuoki Industries** suite by [YuokiTani](https://mods.factorio.c
 <!-- profile:factorio:end -->
 
 <!-- profile:activity:start -->
-<sub>Updated Dec 2, 2026 · totals may include private activity; only public repositories are named.</sub>
+<sub>Updated Dec 3, 2026 · totals may include private activity; only public repositories are named.</sub>
 <!-- profile:activity:end -->
