@@ -1,0 +1,69 @@
+<svg width="840" height="180" viewBox="0 0 840 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Focus and Velocity</title>
+  <desc id="desc">Where my time goes over the past 12 months (6,732 public contributions): Coding agents &amp; AI tooling 40%, jModGuard 30%, 3D printing 12%, Games &amp; Factorio mods 11%, CI &amp; developer infra 8%. Last 30 days: 1,656 commits, 853 pull requests, and 293 distinct PRs reviewed.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-variant-numeric: tabular-nums; }
+    .card { fill: #131922; stroke: #2b3441; }
+    .tile { fill: #0d121a; stroke: #2b3441; }
+    .grid { stroke: #2b3441; }
+    .fg { fill: #f0f6fc; }
+    .mu { fill: #8b949e; }
+    .c1 { fill: #58a6ff; } .c2 { fill: #bc8cff; } .c3 { fill: #3fb950; } .c4 { fill: #e3b341; } .c5 { fill: #6e7681; }
+    .a0 { fill: #58a6ff; } .a1 { fill: #bc8cff; } .a2 { fill: #e3b341; } .a3 { fill: #3fb950; } .a4 { fill: #6e7681; } .a5 { fill: #484f58; }
+    .s0 { stroke: #58a6ff; fill: none; } .s1 { stroke: #bc8cff; fill: none; } .s2 { stroke: #e3b341; fill: none; }
+    .s3 { stroke: #3fb950; fill: none; } .s4 { stroke: #6e7681; fill: none; } .s5 { stroke: #484f58; fill: none; }
+    .delta-pos { fill: rgba(63, 185, 80, 0.16); }
+    .delta-neg { fill: rgba(139, 148, 158, 0.16); }
+    .sprint { fill: rgba(188, 140, 255, 0.13); }
+    .area { fill: #58a6ff; opacity: 0.14; }
+    .line-daily { stroke: #58a6ff; opacity: 0.65; fill: none; }
+    .line-ma { stroke: #bc8cff; fill: none; }
+  
+  </style>
+  <rect class="card" x=".5" y=".5" width="394" height="179" rx="10"/>
+  <text class="fg" x="20" y="25" font-size="12.5" font-weight="700">Where my time goes · 12m</text>
+  <circle class="s0" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="121.59 314.16" stroke-dashoffset="0" transform="rotate(-90 76 94)"/><circle class="s1" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="92.38 314.16" stroke-dashoffset="-124.09" transform="rotate(-90 76 94)"/><circle class="s2" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="33.63 314.16" stroke-dashoffset="-218.97" transform="rotate(-90 76 94)"/><circle class="s3" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="31.43 314.16" stroke-dashoffset="-255.1" transform="rotate(-90 76 94)"/><circle class="s4" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="22.63 314.16" stroke-dashoffset="-289.03" transform="rotate(-90 76 94)"/>
+  <text class="mono fg" x="76" y="93" font-size="15.5" font-weight="700" text-anchor="middle">6,732</text>
+  <text class="mu" x="76" y="107" font-size="9.5" text-anchor="middle">public pts</text>
+  <g transform="translate(150 44)">
+    <circle class="a0" cx="5" cy="-4" r="4"/>
+    <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">Coding agents &amp; AI tooling</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">40%</text>
+  </g>
+  <g transform="translate(150 68)">
+    <circle class="a1" cx="5" cy="-4" r="4"/>
+    <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">jModGuard</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">30%</text>
+  </g>
+  <g transform="translate(150 92)">
+    <circle class="a2" cx="5" cy="-4" r="4"/>
+    <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">3D printing</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">12%</text>
+  </g>
+  <g transform="translate(150 116)">
+    <circle class="a3" cx="5" cy="-4" r="4"/>
+    <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">Games &amp; Factorio mods</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">11%</text>
+  </g>
+  <g transform="translate(150 140)">
+    <circle class="a4" cx="5" cy="-4" r="4"/>
+    <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">CI &amp; developer infra</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">8%</text>
+  </g>
+  <rect class="card" x="406.5" y=".5" width="433" height="179" rx="10"/>
+  <text class="fg" x="424" y="25" font-size="12.5" font-weight="700">Velocity · 60 days</text>
+  <text class="mono mu" x="820" y="25" font-size="10.5" text-anchor="end">PRs +74% vs prior 30d</text>
+  <text x="424" y="51"><tspan class="mono c1" font-size="14.5" font-weight="700">1,656</tspan><tspan class="mu" font-size="10.5" dx="5">commits</tspan><tspan class="mono c2" font-size="14.5" font-weight="700" dx="18">853</tspan><tspan class="mu" font-size="10.5" dx="5">PRs</tspan><tspan class="mono c3" font-size="14.5" font-weight="700" dx="18">293</tspan><tspan class="mu" font-size="10.5" dx="5">reviews</tspan></text>
+  <line class="grid" x1="440" y1="80" x2="816" y2="80" stroke-dasharray="2 3"/>
+  <line class="grid" x1="440" y1="116" x2="816" y2="116" stroke-dasharray="2 3"/>
+  <text class="mono mu" x="435" y="83" font-size="8.5" text-anchor="end">312</text>
+  <text class="mono mu" x="435" y="119" font-size="8.5" text-anchor="end">156</text>
+  <rect class="sprint" x="739.53" y="78" width="44.61" height="74" rx="3"/>
+  <path class="area" d="M440 148.08 L446.37 150.85 L452.75 143.92 L459.12 133.08 L465.49 143.69 L471.86 145.54 L478.24 144.15 L484.61 146 L490.98 133.31 L497.36 140.69 L503.73 147.85 L510.1 151.54 L516.47 143.92 L522.85 146 L529.22 151.31 L535.59 147.85 L541.97 133.77 L548.34 141.85 L554.71 130.77 L561.08 124.08 L567.46 146.92 L573.83 146.23 L580.2 137.69 L586.58 148.31 L592.95 146.92 L599.32 149.69 L605.69 132.62 L612.07 137.46 L618.44 136.54 L624.81 137.69 L631.19 134.23 L637.56 143.46 L643.93 139.77 L650.31 132.38 L656.68 145.54 L663.05 134 L669.42 136.54 L675.8 135.15 L682.17 137.69 L688.54 143.23 L694.92 147.62 L701.29 143.69 L707.66 145.31 L714.03 140.46 L720.41 133.54 L726.78 140.69 L733.15 126.62 L739.53 136.31 L745.9 84.38 L752.27 116.92 L758.64 139.08 L765.02 107.46 L771.39 80 L777.76 120.62 L784.14 101.46 L790.51 104.69 L796.88 115.77 L803.25 133.77 L809.63 143.69 L816 152 L816 152 L440 152 Z"/>
+  <path class="line-daily" d="M440 148.08 L446.37 150.85 L452.75 143.92 L459.12 133.08 L465.49 143.69 L471.86 145.54 L478.24 144.15 L484.61 146 L490.98 133.31 L497.36 140.69 L503.73 147.85 L510.1 151.54 L516.47 143.92 L522.85 146 L529.22 151.31 L535.59 147.85 L541.97 133.77 L548.34 141.85 L554.71 130.77 L561.08 124.08 L567.46 146.92 L573.83 146.23 L580.2 137.69 L586.58 148.31 L592.95 146.92 L599.32 149.69 L605.69 132.62 L612.07 137.46 L618.44 136.54 L624.81 137.69 L631.19 134.23 L637.56 143.46 L643.93 139.77 L650.31 132.38 L656.68 145.54 L663.05 134 L669.42 136.54 L675.8 135.15 L682.17 137.69 L688.54 143.23 L694.92 147.62 L701.29 143.69 L707.66 145.31 L714.03 140.46 L720.41 133.54 L726.78 140.69 L733.15 126.62 L739.53 136.31 L745.9 84.38 L752.27 116.92 L758.64 139.08 L765.02 107.46 L771.39 80 L777.76 120.62 L784.14 101.46 L790.51 104.69 L796.88 115.77 L803.25 133.77 L809.63 143.69 L816 152" stroke-width="1.5" stroke-linejoin="round"/>
+  <path class="line-ma" d="M440 148.08 L446.37 149.46 L452.75 147.62 L459.12 143.98 L465.49 143.92 L471.86 144.19 L478.24 144.19 L484.61 143.89 L490.98 141.38 L497.36 140.92 L503.73 143.03 L510.1 144.15 L516.47 143.92 L522.85 144.19 L529.22 144.95 L535.59 147.02 L541.97 146.03 L548.34 145.18 L554.71 142.21 L561.08 139.37 L567.46 139.51 L573.83 138.78 L580.2 137.33 L586.58 139.41 L592.95 140.13 L599.32 142.84 L605.69 144.05 L612.07 142.7 L618.44 141.32 L624.81 141.32 L631.19 139.31 L637.56 138.81 L643.93 137.4 L650.31 137.36 L656.68 138.52 L663.05 138.15 L669.42 137.99 L675.8 138.12 L682.17 137.3 L688.54 137.79 L694.92 139.97 L701.29 139.7 L707.66 141.32 L714.03 141.88 L720.41 141.65 L726.78 142.08 L733.15 139.7 L739.53 138.09 L745.9 129.62 L752.27 125.56 L758.64 125.36 L765.02 121.64 L771.39 112.97 L777.76 112.11 L784.14 107.13 L790.51 110.03 L796.88 109.87 L803.25 109.11 L809.63 114.29 L816 124.57" stroke-width="2" stroke-linejoin="round"/>
+  <circle class="c2" cx="771.39" cy="80" r="3"/>
+  <text class="mono c2" x="763.39" y="74" font-size="9" font-weight="700" text-anchor="end">NOV 26 · 312</text>
+  <text class="mono mu" x="440" y="168" font-size="9.5">Oct 5</text><text class="mono mu" x="628" y="168" font-size="9.5" text-anchor="middle">Nov 3</text><text class="mono mu" x="816" y="168" font-size="9.5" text-anchor="end">Dec 3</text>
+</svg>

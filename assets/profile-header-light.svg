@@ -1,0 +1,57 @@
+<svg width="840" height="176" viewBox="0 0 840 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">JATMN — Hardware, software, common sense · Twigpine maintainer</title>
+  <desc id="desc">JATMN, Hardware, software, common sense · Twigpine maintainer. 340 merged upstream pull requests, 1,048 pull requests reviewed, 1,656 commits in the last 30 days, and 124,992 Factorio mod downloads across 13 mods.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-variant-numeric: tabular-nums; }
+    .card { fill: #f6f8fa; stroke: #d0d7de; }
+    .tile { fill: #ffffff; stroke: #d0d7de; }
+    .grid { stroke: #d0d7de; }
+    .fg { fill: #1f2328; }
+    .mu { fill: #59636e; }
+    .c1 { fill: #0969da; } .c2 { fill: #8250df; } .c3 { fill: #1a7f37; } .c4 { fill: #bf8700; } .c5 { fill: #6e7781; }
+    .a0 { fill: #0969da; } .a1 { fill: #8250df; } .a2 { fill: #bf8700; } .a3 { fill: #1a7f37; } .a4 { fill: #6e7781; } .a5 { fill: #afb8c1; }
+    .s0 { stroke: #0969da; fill: none; } .s1 { stroke: #8250df; fill: none; } .s2 { stroke: #bf8700; fill: none; }
+    .s3 { stroke: #1a7f37; fill: none; } .s4 { stroke: #6e7781; fill: none; } .s5 { stroke: #afb8c1; fill: none; }
+    .delta-pos { fill: rgba(26, 127, 55, 0.12); }
+    .delta-neg { fill: rgba(89, 99, 110, 0.12); }
+    .sprint { fill: rgba(130, 80, 223, 0.10); }
+    .area { fill: #0969da; opacity: 0.14; }
+    .line-daily { stroke: #0969da; opacity: 0.65; fill: none; }
+    .line-ma { stroke: #8250df; fill: none; }
+  
+  </style>
+  <defs>
+    <radialGradient id="hdrGlow" cx="12%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect class="card" x=".5" y=".5" width="839" height="175" rx="10"/>
+  <rect x="1" y="1" width="838" height="174" rx="10" fill="url(#hdrGlow)"/>
+  <rect class="tile" x="26" y="20" width="200.4" height="22" rx="11"/>
+  <circle class="c3" cx="39" cy="31" r="3.5"/>
+  <text class="mono mu" x="50" y="34.5" font-size="10">3.1× REVIEW-TO-PR RATIO</text>
+  <text class="fg" x="26" y="90" font-size="45" font-weight="700" letter-spacing="-1.2">JATMN</text>
+  <text class="mu" x="26" y="116" font-size="14.5">Hardware, software, common sense · Twigpine maintainer</text>
+  <text class="mono mu" x="26" y="148" font-size="11">openclaude · zero · node · jModGuard · Deneb · jatmn.dev</text>
+  <g transform="translate(466 15)">
+    <rect class="tile" x="0" y="0" width="172" height="68" rx="8"/>
+    <text class="mu" x="14" y="21" font-size="10.5">Upstream merged</text>
+    <text class="mono fg" x="14" y="52" font-size="25" font-weight="700">340</text>
+    <text class="mono c1" x="158" y="50" font-size="10.5" text-anchor="end">PRs ↗</text>
+    <rect class="tile" x="182" y="0" width="172" height="68" rx="8"/>
+    <text class="mu" x="196" y="21" font-size="10.5">PRs reviewed</text>
+    <text class="mono fg" x="196" y="52" font-size="25" font-weight="700">1,048</text>
+    <text class="mono c3" x="340" y="50" font-size="10.5" text-anchor="end">public</text>
+    <rect class="tile" x="0" y="78" width="172" height="68" rx="8"/>
+    <text class="mu" x="14" y="99" font-size="10.5">Commits · 30d</text>
+    <text class="mono fg" x="14" y="130" font-size="22" font-weight="700">1,656</text>
+    <rect class="delta-pos" x="104" y="112" width="54" height="19" rx="9.5"/>
+      <text class="mono c3" x="131" y="125" font-size="10" font-weight="700" text-anchor="middle">+232%</text>
+    <rect class="tile" x="182" y="78" width="172" height="68" rx="8"/>
+    <text class="mu" x="196" y="99" font-size="10.5">Factorio mods</text>
+    <text class="mono fg" x="196" y="130" font-size="22" font-weight="700">125.0k</text>
+    <text class="mono c2" x="342" y="128" font-size="10.5" text-anchor="end">13 mods</text>
+  </g>
+</svg>
