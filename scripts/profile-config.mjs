@@ -3,7 +3,8 @@
 
 export const header = {
   name: "JATMN",
-  title: "Software engineer · open-source maintainer",
+  title: "Hardware, software, common sense · Twigpine maintainer",
+  highlights: ["openclaude", "zero", "node", "jModGuard", "Deneb", "jatmn.dev"],
   tags: ["Coding agents", "Discord tooling", "3D printing", "Factorio mods"],
   location: "Southern California",
   website: "jatmn.dev",
@@ -23,15 +24,15 @@ export const upstream = {
   "Twigpine/openrecall": { focus: "Keeping service keys out of CLI output, code-scanning fixes" },
 };
 
-// Emoji and descriptions for personal projects. Unlisted repositories use 📦 and their
-// GitHub description.
+// Descriptions and meter accent colors for personal projects. Unlisted repositories use
+// "purple" and their GitHub description.
 export const projects = {
-  "jatmn/jModGuard": { emoji: "🛡️", about: "Discord moderation bot with tunable automod and a multi-server WebUI, deployed on Bunny.net." },
-  "jatmn/Deneb": { emoji: "🖨️", about: "Community firmware mod for the UltiMaker 2+ Connect: local-first, faster, safety-preserving." },
-  "jatmn/MagicKites": { emoji: "🪁" },
-  "jatmn/JiStats": { emoji: "📊" },
-  "jatmn/Codex-warp": { emoji: "🔀", about: "Tiny proxy that lets Codex CLI talk to OpenAI-compatible providers." },
-  "jatmn/neon-convoy": { emoji: "🕹️", about: "Synthwave browser rescue puzzle game with AI drones, destructible terrain, and ten campaign sectors." },
+  "jatmn/jModGuard": { emoji: "🛡️", color: "purple", about: "Discord moderation bot with tunable automod and a multi-server WebUI, deployed on Bunny.net." },
+  "jatmn/Deneb": { emoji: "🖨️", color: "amber", about: "Community firmware mod for the UltiMaker 2+ Connect: local-first, faster, safety-preserving." },
+  "jatmn/MagicKites": { emoji: "🪁", color: "slate" },
+  "jatmn/JiStats": { emoji: "📊", color: "blue" },
+  "jatmn/Codex-warp": { emoji: "🔀", color: "blue", about: "Tiny proxy that lets Codex CLI talk to OpenAI-compatible providers." },
+  "jatmn/neon-convoy": { emoji: "🕹️", color: "green", about: "Synthwave browser rescue puzzle game with AI drones, destructible terrain, and ten campaign sectors." },
 };
 
 // Factorio mod portal names. "own" mods are mine; "yuoki" mods are the Yuoki Industries

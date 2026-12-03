@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdtemp, mkdir, copyFile, writeFile, readFile, rm } from "node:fs/promises";
+import { mkdtemp, mkdir, copyFile, writeFile, readFile, readdir, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
@@ -87,7 +87,7 @@ globalThis.fetch = async (url, options) => {
   } else if (query.includes("query ProjectCommits")) {
     data = {};
     for (const [, alias] of query.matchAll(/(p\\d+): repository/g)) {
-      data[alias] = { defaultBranchRef: { target: { history: { totalCount: 712 } } } };
+      data[alias] = { defaultBranchRef: { target: { history: { totalCount: alias === "p0" ? 712 : 356 } } } };
     }
   } else if (query.includes("query ContributionCalendar(")) {
     data = { user: { recentContributions: { contributionCalendar: { weeks: [{ contributionDays: [{ date: "2026-09-28", contributionCount: 3 }, { date: "2026-09-29", contributionCount: 3 }] }] } } } };
@@ -104,10 +104,13 @@ globalThis.fetch = async (url, options) => {
 `;
 
 const config = `
-export const header = { name: "JATMN", title: "Engineer", tags: ["Agents"], location: "SoCal", website: "jat.mn" };
+export const header = { name: "JATMN", title: "Hardware, software, common sense", highlights: ["openclaude", "jModGuard"], tags: ["Agents"], location: "SoCal", website: "jat.mn" };
 export const excludedOwners = ["techbreww", "joeltelling"];
 export const upstream = { "Twigpine/openclaude": { role: "Maintainer", focus: "Provider shims" } };
-export const projects = { "jatmn/jModGuard": { emoji: "🛡️", about: "Discord moderation bot" } };
+export const projects = {
+  "jatmn/jModGuard": { emoji: "🛡️", color: "purple", about: "Discord moderation bot" },
+  "jatmn/Deneb": { emoji: "🖨️", color: "amber" },
+};
 export const factorioMods = [
   { id: "jatz-distribution", group: "own", repo: "jatmn/jatz-distribution", about: "Freight trucks" },
   { id: "Yuoki", group: "yuoki", repo: "jatmn/Yuoki-Factorio-2.x", title: "Yuoki Industries" },
@@ -135,45 +138,73 @@ async function setup() {
   return { dir, run, read };
 }
 
-test("README sections link contributions and follow retention, privacy, and exclusion rules", async () => {
+test("README sections link contributions, render dual-ratio LED meters, and follow privacy/exclusion rules", async () => {
   const { dir, run, read } = await setup();
   try {
+    // Seed a stale bar SVG to verify unused bars are pruned on regeneration.
+    await mkdir(join(dir, "assets/bars"), { recursive: true });
+    await writeFile(join(dir, "assets/bars/stale-unused.svg"), "<svg/>");
+
     const result = run();
     assert.equal(result.status, 0, result.stderr);
     const readme = await read("README.md");
     const metrics = JSON.parse(await read("assets/profile-metrics.json"));
 
-    // Upstream: linked merged and reviewed PR searches; deleted forks, blocked owners, and own repos are left out.
-    assert.match(readme, /\[`Twigpine\/openclaude`\]\(https:\/\/github\.com\/Twigpine\/openclaude\)<br><sub>Maintainer · Provider shims<\/sub>/);
+    // Upstream: linked merged and reviewed PR searches with dual-ratio authored/reviewed LED bar.
+    assert.match(readme, /\[`Twigpine\/openclaude`\]\(https:\/\/github\.com\/Twigpine\/openclaude\)<br><sub>Maintainer · Provider shims<\/sub> \| <img src="\.\/assets\/bars\/dual-3-7\.svg" width="78" height="9" alt="298 authored, 584 reviewed">/);
     assert.ok(readme.includes("[298 merged ↗](https://github.com/Twigpine/openclaude/pulls?q=is%3Apr+is%3Amerged+author%3Ajatmn)"));
     assert.ok(readme.includes("[584 reviewed ↗](https://github.com/Twigpine/openclaude/pulls?q=is%3Apr+reviewed-by%3Ajatmn+-author%3Ajatmn)"));
     assert.ok(readme.includes("[Ultimaker/CuraEngine](https://github.com/Ultimaker/CuraEngine/pulls?q=is%3Apr+author%3Ajatmn) (11 open PRs)"));
+    assert.ok(readme.includes("Mix: blue = authored, green = reviewed"));
     for (const hidden of ["three.js", "joeltelling/print-farm-manager", "techbreww/docs", "jatmn/private", "stale"]) {
       assert.ok(!readme.includes(hidden), `${hidden} should not appear in the README`);
     }
     assert.deepEqual(metrics.upstream.totals, { merged: 301, reviewed: 1041 });
 
-    // Projects: ranked by past-year contributions, without forks, the profile repo, or Factorio mods.
+    // Projects: ranked by past-year contributions with proportional LED meters.
     assert.deepEqual(metrics.projects.map((project) => project.name), ["jModGuard", "Deneb"]);
-    assert.match(readme, /🛡️ \[`jModGuard`\]\(https:\/\/github\.com\/jatmn\/jModGuard\)<br><sub>Discord moderation bot<\/sub> \| 712 commits \| \[v0\.2\.3\]/);
-    assert.match(readme, /📦 \[`Deneb`\][^\n]*\| \[site ↗\]\(https:\/\/Deneb3D\.dev\) \|/);
+    assert.match(readme, /🛡️ \[`jModGuard`\]\(https:\/\/github\.com\/jatmn\/jModGuard\)<br><sub>Discord moderation bot<\/sub> \| <img src="\.\/assets\/bars\/led-purple-10\.svg" width="78" height="9" alt="712 commits"> \| 712 \| \[v0\.2\.3\]/);
+    assert.match(readme, /🖨️ \[`Deneb`\][^\n]*\| <img src="\.\/assets\/bars\/led-amber-5\.svg" width="78" height="9" alt="356 commits"> \| 356 \| \[site ↗\]\(https:\/\/Deneb3D\.dev\) \|/);
 
-    // Factorio: live downloads and latest portal release.
-    assert.ok(readme.includes("| [**Jat'z Distribution**](https://mods.factorio.com/mod/jatz-distribution) <sub>· [source](https://github.com/jatmn/jatz-distribution)</sub><br><sub>Freight trucks</sub> | 225 | [v0.1.10](https://mods.factorio.com/mod/jatz-distribution/changelog) |"));
+    // Factorio: live downloads, latest portal release, and share LED meters.
+    assert.ok(readme.includes('| [**Jat\'z Distribution**](https://mods.factorio.com/mod/jatz-distribution) <sub>· [source](https://github.com/jatmn/jatz-distribution)</sub><br><sub>Freight trucks</sub> | <img src="./assets/bars/led-cyan-10.svg" width="78" height="9" alt="225 downloads"> | 225 | [v0.1.10](https://mods.factorio.com/mod/jatz-distribution/changelog) |'));
     assert.ok(readme.includes("suite by [YuokiTani](https://mods.factorio.com/user/YuokiTani) for Factorio 2.1 (36,756 downloads across 1 mod)"));
+
+    // Generated LED bars exist and stale bar was pruned.
+    const barEntries = (await readdir(join(dir, "assets/bars"))).sort();
+    assert.deepEqual(barEntries, [
+      "dual-3-7.svg",
+      "led-amber-10.svg",
+      "led-amber-5.svg",
+      "led-cyan-10.svg",
+      "led-purple-10.svg",
+    ]);
+    const dualBar = await read("assets/bars/dual-3-7.svg");
+    assert.equal((dualBar.match(/fill="#2f81f7"/g) ?? []).length, 3);
+    assert.equal((dualBar.match(/fill="#3fb950"/g) ?? []).length, 7);
 
     // Focus areas count only public, non-blocked repositories outside the profile repo.
     assert.deepEqual(metrics.focusAreas.map(({ key, contributions }) => [key, contributions]),
       [["jmodguard", 700], ["agents", 100], ["games", 90], ["other", 715]]);
-    const focus = await read("assets/profile-focus.svg");
-    assert.match(focus, /Coding agents<\/text>\s*<text[^>]*>6%<\/text>/);
 
-    const header = await read("assets/profile-header.svg");
-    assert.match(header, />301<\/text>/);
-    assert.match(header, />1,041<\/text>/);
-    const activity = await read("assets/profile-metrics.svg");
-    assert.match(activity, /prefers-color-scheme: dark/);
-    assert.match(activity, />11<\/text>/);
+    // Dual dark/light cockpit SVGs render ratio pill, KPIs, donut, and velocity metrics.
+    const headerDark = await read("assets/profile-header-dark.svg");
+    const headerLight = await read("assets/profile-header-light.svg");
+    assert.match(headerDark, />3\.5× REVIEW-TO-PR RATIO<\/text>/);
+    assert.match(headerDark, />301<\/text>/);
+    assert.match(headerDark, />1,041<\/text>/);
+    assert.match(headerDark, />37\.0k<\/text>/);
+    assert.match(headerDark, /#131922/);
+    assert.match(headerLight, /#f6f8fa/);
+
+    const metricsDark = await read("assets/profile-metrics-dark.svg");
+    const metricsLight = await read("assets/profile-metrics-light.svg");
+    assert.match(metricsDark, /Where my time goes · 12m/);
+    assert.match(metricsDark, />1,605<\/text>/);
+    assert.match(metricsDark, /Coding agents<\/text>\s*<text[^>]*>6%<\/text>/);
+    assert.match(metricsDark, />11<\/tspan>/);
+    assert.match(metricsDark, /SEP 29 · 12/);
+    assert.match(metricsLight, /#f6f8fa/);
     assert.equal(metrics.contributionTrends.last60Days[1].commits, 9);
   } finally {
     await rm(dir, { recursive: true, force: true });
@@ -187,7 +218,7 @@ test("an unavailable mod portal entry keeps its previous counts", async () => {
     const result = run({ PORTAL_DOWN: "Yuoki" });
     assert.equal(result.status, 0, result.stderr);
     assert.match(result.stderr, /Factorio mod Yuoki is unavailable \(HTTP 503\); keeping the previous counts\./);
-    assert.ok((await read("README.md")).includes("[**Yuoki Industries**](https://mods.factorio.com/mod/Yuoki) <sub>· [source](https://github.com/jatmn/Yuoki-Factorio-2.x)</sub> | 36,756 | [v1.3.2]"));
+    assert.ok((await read("README.md")).includes("[**Yuoki Industries**](https://mods.factorio.com/mod/Yuoki) <sub>· [source](https://github.com/jatmn/Yuoki-Factorio-2.x)</sub> | <img src=\"./assets/bars/led-amber-10.svg\" width=\"78\" height=\"9\" alt=\"36,756 downloads\"> | 36,756 | [v1.3.2]"));
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
@@ -202,6 +233,7 @@ test("missing README markers fail without rewriting any output", async () => {
     assert.match(result.stderr, /README\.md is missing the <!-- profile:upstream:start -->/);
     assert.equal(await read("README.md"), "# no markers\n");
     await assert.rejects(read("assets/profile-metrics.json"));
+    await assert.rejects(readdir(join(dir, "assets/bars")));
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
