@@ -6,36 +6,29 @@
   "followers": 34,
   "following": 12,
   "publicRepos": 39,
-  "updatedAt": "2026-12-03T13:25:18.971Z",
+  "updatedAt": "2026-12-04T13:19:51.148Z",
   "privacy": {
     "contributionTotalsMayIncludePrivateActivity": true,
     "repositoryDetailsArePublicOnly": true
   },
   "contributions": {
-    "totalCommitContributions": 2918,
-    "totalPullRequestContributions": 1791,
-    "totalPullRequestReviewContributions": 1479,
-    "totalIssueContributions": 620,
+    "totalCommitContributions": 2968,
+    "totalPullRequestContributions": 1823,
+    "totalPullRequestReviewContributions": 1486,
+    "totalIssueContributions": 628,
     "totalRepositoriesWithContributedCommits": 32
   },
   "contributionWindows": {
     "last30Days": {
-      "totalCommitContributions": 1658,
-      "totalPullRequestContributions": 854,
-      "totalPullRequestReviewContributions": 296,
-      "totalIssueContributions": 434,
+      "totalCommitContributions": 1673,
+      "totalPullRequestContributions": 853,
+      "totalPullRequestReviewContributions": 294,
+      "totalIssueContributions": 441,
       "totalRepositoriesWithContributedCommits": 20
     }
   },
   "contributionTrends": {
     "last60Days": [
-      {
-        "date": "2026-10-05",
-        "count": 22,
-        "commits": 6,
-        "pullRequests": 9,
-        "reviews": 3
-      },
       {
         "date": "2026-10-06",
         "count": 5,
@@ -409,7 +402,7 @@
       },
       {
         "date": "2026-11-28",
-        "count": 229,
+        "count": 228,
         "commits": 174,
         "pullRequests": 35,
         "reviews": 10
@@ -437,30 +430,30 @@
       },
       {
         "date": "2026-12-02",
-        "count": 68,
-        "commits": 25,
+        "count": 73,
+        "commits": 30,
         "pullRequests": 9,
         "reviews": 6
       },
       {
         "date": "2026-12-03",
-        "count": 18,
-        "commits": 0,
-        "pullRequests": 0,
-        "reviews": 5
+        "count": 107,
+        "commits": 41,
+        "pullRequests": 31,
+        "reviews": 11
+      },
+      {
+        "date": "2026-12-04",
+        "count": 7,
+        "commits": 4,
+        "pullRequests": 1,
+        "reviews": 2
       }
     ],
     "last7Days": [
       {
-        "date": "2026-11-27",
-        "count": 176,
-        "commits": 90,
-        "pullRequests": 29,
-        "reviews": 23
-      },
-      {
         "date": "2026-11-28",
-        "count": 229,
+        "count": 228,
         "commits": 174,
         "pullRequests": 35,
         "reviews": 10
@@ -488,17 +481,24 @@
       },
       {
         "date": "2026-12-02",
-        "count": 68,
-        "commits": 25,
+        "count": 73,
+        "commits": 30,
         "pullRequests": 9,
         "reviews": 6
       },
       {
         "date": "2026-12-03",
-        "count": 18,
-        "commits": 0,
-        "pullRequests": 0,
-        "reviews": 5
+        "count": 107,
+        "commits": 41,
+        "pullRequests": 31,
+        "reviews": 11
+      },
+      {
+        "date": "2026-12-04",
+        "count": 7,
+        "commits": 4,
+        "pullRequests": 1,
+        "reviews": 2
       }
     ]
   },
@@ -507,47 +507,47 @@
       "key": "agents",
       "colorIndex": 0,
       "label": "Coding agents & AI tooling",
-      "percent": 39.3,
-      "contributions": 2659,
+      "percent": 39,
+      "contributions": 2674,
       "note": "openclaude · JiStats · node · zero · Codex-warp"
     },
     {
       "key": "jmodguard",
       "colorIndex": 1,
       "label": "jModGuard",
-      "percent": 30.5,
-      "contributions": 2065,
+      "percent": 30.8,
+      "contributions": 2117,
       "note": "Discord moderation bot (Rust)"
     },
     {
       "key": "printing",
       "colorIndex": 2,
       "label": "3D printing",
-      "percent": 11.4,
-      "contributions": 773,
+      "percent": 11.5,
+      "contributions": 787,
       "note": "Deneb · solidcraft · CuraEngine"
     },
     {
       "key": "games",
       "colorIndex": 3,
       "label": "Games & Factorio mods",
-      "percent": 10.7,
-      "contributions": 726,
+      "percent": 10.8,
+      "contributions": 742,
       "note": "Yuoki Industries · Jat'z Distribution · Neon Convoy"
     },
     {
       "key": "infra",
       "colorIndex": 4,
       "label": "CI & developer infra",
-      "percent": 8,
+      "percent": 7.9,
       "contributions": 539,
       "note": "MagicKites · Cap · pnpm"
     }
   ],
   "upstream": {
     "totals": {
-      "merged": 340,
-      "reviewed": 1048
+      "merged": 343,
+      "reviewed": 1053
     },
     "featured": [
       {
@@ -555,8 +555,8 @@
         "url": "https://github.com/Twigpine/openclaude",
         "role": "Maintainer",
         "focus": "Provider shims, background sessions, context management, MCP",
-        "merged": 298,
-        "reviewed": 584,
+        "merged": 300,
+        "reviewed": 586,
         "open": 0
       },
       {
@@ -565,8 +565,8 @@
         "role": "Maintainer",
         "focus": "Security and dependency fixes, issue-ID hardening, scoped CI",
         "merged": 8,
-        "reviewed": 241,
-        "open": 1
+        "reviewed": 244,
+        "open": 0
       },
       {
         "nameWithOwner": "Twigpine/zero",
@@ -611,9 +611,9 @@
         "url": "https://github.com/tangency-labs/solidcraft",
         "role": "Contributor",
         "focus": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web…",
-        "merged": 2,
+        "merged": 3,
         "reviewed": 0,
-        "open": 1
+        "open": 0
       },
       {
         "nameWithOwner": "milind-soni/OpenMausBot",
@@ -622,7 +622,7 @@
         "focus": "Open-source Grok Bot alternative with a virtual machine that bots can use",
         "merged": 1,
         "reviewed": 0,
-        "open": 1
+        "open": 0
       },
       {
         "nameWithOwner": "MnHebi/Yuoki-Tech-Tree-Extra-Vanilla",
@@ -655,7 +655,7 @@
         "nameWithOwner": "unslothai/unsloth",
         "url": "https://github.com/unslothai/unsloth",
         "role": "Contributor",
-        "focus": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSee…",
+        "focus": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-…",
         "merged": 0,
         "reviewed": 0,
         "open": 2
@@ -670,8 +670,8 @@
       "emoji": "🛡️",
       "color": "purple",
       "about": "Discord moderation bot with tunable automod and a multi-server WebUI, deployed on Bunny.net.",
-      "commits": 723,
-      "contributionsPastYear": 2065,
+      "commits": 749,
+      "contributionsPastYear": 2117,
       "release": {
         "tagName": "v0.2.4",
         "url": "https://github.com/jatmn/jModGuard/releases/tag/v0.2.4"
@@ -751,7 +751,7 @@
         "title": "Yuoki Industries",
         "about": "Please use together with Yuoki Industries Engines for best experience !\r\n\r\nadds more content like generators, ressource-transformations, machinery, turrets ...\r\n",
         "owner": "YuokiTani",
-        "downloads": 36764,
+        "downloads": 36770,
         "version": "1.3.2"
       },
       {
@@ -771,7 +771,7 @@
         "title": "Railways",
         "about": "Yuoki Industries - Railways is a decorative railway mod",
         "owner": "YuokiTani",
-        "downloads": 22134,
+        "downloads": 22144,
         "version": "1.4.1"
       },
       {
@@ -781,7 +781,7 @@
         "title": "YIR Uranium Power Trains",
         "about": "Adds cargo wagons and locomotives Uranium themed.",
         "owner": "YuokiTani",
-        "downloads": 15659,
+        "downloads": 15669,
         "version": "1.4.0"
       },
       {
@@ -791,7 +791,7 @@
         "title": "YIR Yuoki Railroads",
         "about": "Adds cargo wagons and locomotives Yuoki-Railroads themed.",
         "owner": "YuokiTani",
-        "downloads": 15571,
+        "downloads": 15582,
         "version": "1.4.0"
       },
       {
@@ -801,7 +801,7 @@
         "title": "YIR Americans",
         "about": "Adds some American style rolling stock.",
         "owner": "YuokiTani",
-        "downloads": 8194,
+        "downloads": 8203,
         "version": "1.4.0"
       },
       {
@@ -811,7 +811,7 @@
         "title": "Basic Robots",
         "about": "Basic construction and logistics robots for the early game.",
         "owner": "jatmn",
-        "downloads": 525,
+        "downloads": 527,
         "version": "0.3.1"
       },
       {
@@ -831,7 +831,7 @@
         "title": "Jat'z Distribution",
         "about": "Armored freight trucks and depots that supply your factory by road.",
         "owner": "jatmn",
-        "downloads": 228,
+        "downloads": 233,
         "version": "0.1.10"
       },
       {
@@ -851,7 +851,7 @@
         "title": "Profit from War",
         "about": "get rich from trade",
         "owner": "YuokiTani",
-        "downloads": 115,
+        "downloads": 116,
         "version": "0.5.1"
       },
       {
