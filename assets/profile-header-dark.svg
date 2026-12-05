@@ -1,6 +1,6 @@
 <svg width="840" height="176" viewBox="0 0 840 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">JATMN — Hardware, software, common sense · Twigpine maintainer</title>
-  <desc id="desc">JATMN, Hardware, software, common sense · Twigpine maintainer. 343 merged upstream pull requests, 1,053 pull requests reviewed, 1,673 commits in the last 30 days, and 125,046 Factorio mod downloads across 13 mods.</desc>
+  <desc id="desc">JATMN, Hardware, software, common sense · Twigpine maintainer. 344 merged upstream pull requests, 1,058 pull requests reviewed, 1,718 commits in the last 30 days, and 125,119 Factorio mod downloads across 13 mods.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-variant-numeric: tabular-nums; }
@@ -38,20 +38,20 @@
   <g transform="translate(466 15)">
     <rect class="tile" x="0" y="0" width="172" height="68" rx="8"/>
     <text class="mu" x="14" y="21" font-size="10.5">Upstream merged</text>
-    <text class="mono fg" x="14" y="52" font-size="25" font-weight="700">343</text>
+    <text class="mono fg" x="14" y="52" font-size="25" font-weight="700">344</text>
     <text class="mono c1" x="158" y="50" font-size="10.5" text-anchor="end">PRs ↗</text>
     <rect class="tile" x="182" y="0" width="172" height="68" rx="8"/>
     <text class="mu" x="196" y="21" font-size="10.5">PRs reviewed</text>
-    <text class="mono fg" x="196" y="52" font-size="25" font-weight="700">1,053</text>
+    <text class="mono fg" x="196" y="52" font-size="25" font-weight="700">1,058</text>
     <text class="mono c3" x="340" y="50" font-size="10.5" text-anchor="end">public</text>
     <rect class="tile" x="0" y="78" width="172" height="68" rx="8"/>
     <text class="mu" x="14" y="99" font-size="10.5">Commits · 30d</text>
-    <text class="mono fg" x="14" y="130" font-size="22" font-weight="700">1,673</text>
+    <text class="mono fg" x="14" y="130" font-size="22" font-weight="700">1,718</text>
     <rect class="delta-pos" x="104" y="112" width="54" height="19" rx="9.5"/>
-      <text class="mono c3" x="131" y="125" font-size="10" font-weight="700" text-anchor="middle">+217%</text>
+      <text class="mono c3" x="131" y="125" font-size="10" font-weight="700" text-anchor="middle">+218%</text>
     <rect class="tile" x="182" y="78" width="172" height="68" rx="8"/>
     <text class="mu" x="196" y="99" font-size="10.5">Factorio mods</text>
-    <text class="mono fg" x="196" y="130" font-size="22" font-weight="700">125.0k</text>
+    <text class="mono fg" x="196" y="130" font-size="22" font-weight="700">125.1k</text>
     <text class="mono c2" x="342" y="128" font-size="10.5" text-anchor="end">13 mods</text>
   </g>
 </svg>
