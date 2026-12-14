@@ -3,39 +3,32 @@
   "name": "JATMN",
   "location": "SoCal",
   "websiteUrl": "http://jatmn.dev",
-  "followers": 34,
+  "followers": 35,
   "following": 12,
-  "publicRepos": 40,
-  "updatedAt": "2026-12-13T13:19:33.936Z",
+  "publicRepos": 41,
+  "updatedAt": "2026-12-14T13:24:48.449Z",
   "privacy": {
     "contributionTotalsMayIncludePrivateActivity": true,
     "repositoryDetailsArePublicOnly": true
   },
   "contributions": {
-    "totalCommitContributions": 3649,
-    "totalPullRequestContributions": 2185,
-    "totalPullRequestReviewContributions": 1629,
+    "totalCommitContributions": 3763,
+    "totalPullRequestContributions": 2222,
+    "totalPullRequestReviewContributions": 1638,
     "totalIssueContributions": 636,
-    "totalRepositoriesWithContributedCommits": 33
+    "totalRepositoriesWithContributedCommits": 34
   },
   "contributionWindows": {
     "last30Days": {
-      "totalCommitContributions": 2168,
-      "totalPullRequestContributions": 1038,
-      "totalPullRequestReviewContributions": 308,
+      "totalCommitContributions": 2271,
+      "totalPullRequestContributions": 1067,
+      "totalPullRequestReviewContributions": 315,
       "totalIssueContributions": 365,
-      "totalRepositoriesWithContributedCommits": 25
+      "totalRepositoriesWithContributedCommits": 26
     }
   },
   "contributionTrends": {
     "last60Days": [
-      {
-        "date": "2026-10-15",
-        "count": 21,
-        "commits": 8,
-        "pullRequests": 5,
-        "reviews": 6
-      },
       {
         "date": "2026-10-16",
         "count": 2,
@@ -409,7 +402,7 @@
       },
       {
         "date": "2026-12-08",
-        "count": 229,
+        "count": 228,
         "commits": 95,
         "pullRequests": 59,
         "reviews": 75
@@ -430,37 +423,37 @@
       },
       {
         "date": "2026-12-11",
-        "count": 156,
+        "count": 155,
         "commits": 88,
         "pullRequests": 61,
         "reviews": 7
       },
       {
         "date": "2026-12-12",
-        "count": 93,
-        "commits": 71,
+        "count": 119,
+        "commits": 97,
         "pullRequests": 18,
         "reviews": 3
       },
       {
         "date": "2026-12-13",
-        "count": 1,
-        "commits": 1,
-        "pullRequests": 0,
-        "reviews": 0
+        "count": 132,
+        "commits": 89,
+        "pullRequests": 35,
+        "reviews": 9
+      },
+      {
+        "date": "2026-12-14",
+        "count": 6,
+        "commits": 0,
+        "pullRequests": 2,
+        "reviews": 4
       }
     ],
     "last7Days": [
       {
-        "date": "2026-12-07",
-        "count": 177,
-        "commits": 85,
-        "pullRequests": 48,
-        "reviews": 50
-      },
-      {
         "date": "2026-12-08",
-        "count": 229,
+        "count": 228,
         "commits": 95,
         "pullRequests": 59,
         "reviews": 75
@@ -481,24 +474,31 @@
       },
       {
         "date": "2026-12-11",
-        "count": 156,
+        "count": 155,
         "commits": 88,
         "pullRequests": 61,
         "reviews": 7
       },
       {
         "date": "2026-12-12",
-        "count": 93,
-        "commits": 71,
+        "count": 119,
+        "commits": 97,
         "pullRequests": 18,
         "reviews": 3
       },
       {
         "date": "2026-12-13",
-        "count": 1,
-        "commits": 1,
-        "pullRequests": 0,
-        "reviews": 0
+        "count": 132,
+        "commits": 89,
+        "pullRequests": 35,
+        "reviews": 9
+      },
+      {
+        "date": "2026-12-14",
+        "count": 6,
+        "commits": 0,
+        "pullRequests": 2,
+        "reviews": 4
       }
     ]
   },
@@ -507,47 +507,47 @@
       "key": "agents",
       "colorIndex": 0,
       "label": "Coding agents & AI tooling",
-      "percent": 35.9,
-      "contributions": 2893,
+      "percent": 35.4,
+      "contributions": 2913,
       "note": "openclaude · JiStats · node · Codex-warp · zero"
     },
     {
       "key": "jmodguard",
       "colorIndex": 1,
       "label": "jModGuard",
-      "percent": 30.3,
-      "contributions": 2442,
+      "percent": 29.8,
+      "contributions": 2451,
       "note": "Discord moderation bot (Rust)"
     },
     {
       "key": "printing",
       "colorIndex": 2,
       "label": "3D printing",
-      "percent": 14.5,
-      "contributions": 1168,
-      "note": "Deneb · solidcraft · CuraEngine"
+      "percent": 15.6,
+      "contributions": 1279,
+      "note": "Deneb · solidcraft"
     },
     {
       "key": "games",
       "colorIndex": 3,
       "label": "Games & Factorio mods",
-      "percent": 12.5,
-      "contributions": 1009,
+      "percent": 12.4,
+      "contributions": 1019,
       "note": "Yuoki Industries · Jat'z Distribution · Neon Convoy"
     },
     {
       "key": "infra",
       "colorIndex": 4,
       "label": "CI & developer infra",
-      "percent": 6.7,
-      "contributions": 539,
+      "percent": 6.6,
+      "contributions": 542,
       "note": "MagicKites · Cap · pnpm"
     }
   ],
   "upstream": {
     "totals": {
-      "merged": 359,
-      "reviewed": 1192
+      "merged": 364,
+      "reviewed": 1201
     },
     "featured": [
       {
@@ -555,8 +555,8 @@
         "url": "https://github.com/Twigpine/openclaude",
         "role": "Maintainer",
         "focus": "Provider shims, background sessions, context management, MCP",
-        "merged": 311,
-        "reviewed": 595,
+        "merged": 316,
+        "reviewed": 596,
         "open": 0
       },
       {
@@ -565,7 +565,7 @@
         "role": "Maintainer",
         "focus": "Security and dependency fixes, issue-ID hardening, scoped CI",
         "merged": 13,
-        "reviewed": 374,
+        "reviewed": 382,
         "open": 0
       },
       {
@@ -670,8 +670,8 @@
       "emoji": "🛡️",
       "color": "purple",
       "about": "Discord moderation bot with tunable automod and a multi-server WebUI, deployed on Bunny.net.",
-      "commits": 914,
-      "contributionsPastYear": 2442,
+      "commits": 918,
+      "contributionsPastYear": 2451,
       "release": {
         "tagName": "v0.2.5",
         "url": "https://github.com/jatmn/jModGuard/releases/tag/v0.2.5"
@@ -685,8 +685,8 @@
       "emoji": "🖨️",
       "color": "amber",
       "about": "Community firmware mod for the UltiMaker 2+ Connect: local-first, faster, safety-preserving.",
-      "commits": 938,
-      "contributionsPastYear": 1123,
+      "commits": 1033,
+      "contributionsPastYear": 1234,
       "release": null,
       "homepage": "https://Deneb3D.dev"
     },
@@ -698,7 +698,7 @@
       "color": "slate",
       "about": "Self-hosted Buildkite agents on Bunny Magic Containers",
       "commits": 397,
-      "contributionsPastYear": 507,
+      "contributionsPastYear": 510,
       "release": null,
       "homepage": null
     },
@@ -710,7 +710,7 @@
       "color": "blue",
       "about": "Windows desktop app for tracking AI usage and quotas",
       "commits": 292,
-      "contributionsPastYear": 436,
+      "contributionsPastYear": 437,
       "release": null,
       "homepage": "https://jistats.app"
     },
@@ -751,7 +751,7 @@
         "title": "Yuoki Industries",
         "about": "Please use together with Yuoki Industries Engines for best experience !\r\n\r\nadds more content like generators, ressource-transformations, machinery, turrets ...\r\n",
         "owner": "YuokiTani",
-        "downloads": 36875,
+        "downloads": 36883,
         "version": "1.3.4"
       },
       {
@@ -761,7 +761,7 @@
         "title": "Engines",
         "about": "additional/alternate power generation, MF, agriculture in a different way",
         "owner": "YuokiTani",
-        "downloads": 25385,
+        "downloads": 25390,
         "version": "1.3.5"
       },
       {
@@ -771,7 +771,7 @@
         "title": "Railways",
         "about": "Yuoki Industries - Railways is a decorative railway mod",
         "owner": "YuokiTani",
-        "downloads": 22241,
+        "downloads": 22257,
         "version": "1.4.1"
       },
       {
@@ -781,7 +781,7 @@
         "title": "YIR Uranium Power Trains",
         "about": "Adds cargo wagons and locomotives Uranium themed.",
         "owner": "YuokiTani",
-        "downloads": 15750,
+        "downloads": 15764,
         "version": "1.4.0"
       },
       {
@@ -791,7 +791,7 @@
         "title": "YIR Yuoki Railroads",
         "about": "Adds cargo wagons and locomotives Yuoki-Railroads themed.",
         "owner": "YuokiTani",
-        "downloads": 15669,
+        "downloads": 15683,
         "version": "1.4.0"
       },
       {
@@ -801,7 +801,7 @@
         "title": "YIR Americans",
         "about": "Adds some American style rolling stock.",
         "owner": "YuokiTani",
-        "downloads": 8285,
+        "downloads": 8294,
         "version": "1.4.0"
       },
       {
@@ -811,7 +811,7 @@
         "title": "Basic Robots",
         "about": "Basic construction and logistics robots for the early game.",
         "owner": "jatmn",
-        "downloads": 540,
+        "downloads": 541,
         "version": "0.3.1"
       },
       {
@@ -821,7 +821,7 @@
         "title": "Jat'z Distribution",
         "about": "Armored freight trucks and depots that supply your factory by road.",
         "owner": "jatmn",
-        "downloads": 319,
+        "downloads": 327,
         "version": "0.1.14"
       },
       {
@@ -831,7 +831,7 @@
         "title": "Aquilo: Make Bots Great Again",
         "about": "Restores normal robot energy usage on Aquilo.",
         "owner": "jatmn",
-        "downloads": 237,
+        "downloads": 238,
         "version": "0.0.2"
       },
       {
@@ -841,8 +841,8 @@
         "title": "Yuoki Industries: Quinityn",
         "about": "Space Age planet for Yuoki Industries with liquid unicomp seas.",
         "owner": "jatmn",
-        "downloads": 135,
-        "version": "0.1.4"
+        "downloads": 143,
+        "version": "0.1.6"
       },
       {
         "id": "InsertersDontNeedPower2_x",
@@ -851,7 +851,7 @@
         "title": "Inserters Don't Need Power",
         "about": "Factorio 2.1 port: inserters of all kinds run without power.",
         "owner": "jatmn",
-        "downloads": 134,
+        "downloads": 136,
         "version": "0.1.0"
       },
       {
@@ -861,7 +861,7 @@
         "title": "Profit from War",
         "about": "get rich from trade",
         "owner": "YuokiTani",
-        "downloads": 120,
+        "downloads": 121,
         "version": "0.5.1"
       },
       {
