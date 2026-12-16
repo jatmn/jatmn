@@ -6,36 +6,29 @@
   "followers": 35,
   "following": 12,
   "publicRepos": 41,
-  "updatedAt": "2026-12-15T13:23:06.733Z",
+  "updatedAt": "2026-12-16T13:18:24.867Z",
   "privacy": {
     "contributionTotalsMayIncludePrivateActivity": true,
     "repositoryDetailsArePublicOnly": true
   },
   "contributions": {
-    "totalCommitContributions": 4241,
-    "totalPullRequestContributions": 2325,
+    "totalCommitContributions": 4455,
+    "totalPullRequestContributions": 2414,
     "totalPullRequestReviewContributions": 1641,
-    "totalIssueContributions": 676,
+    "totalIssueContributions": 747,
     "totalRepositoriesWithContributedCommits": 34
   },
   "contributionWindows": {
     "last30Days": {
-      "totalCommitContributions": 2738,
-      "totalPullRequestContributions": 1159,
-      "totalPullRequestReviewContributions": 315,
-      "totalIssueContributions": 404,
+      "totalCommitContributions": 2943,
+      "totalPullRequestContributions": 1240,
+      "totalPullRequestReviewContributions": 304,
+      "totalIssueContributions": 470,
       "totalRepositoriesWithContributedCommits": 26
     }
   },
   "contributionTrends": {
     "last60Days": [
-      {
-        "date": "2026-10-17",
-        "count": 54,
-        "commits": 15,
-        "pullRequests": 17,
-        "reviews": 3
-      },
       {
         "date": "2026-10-18",
         "count": 28,
@@ -437,27 +430,27 @@
       },
       {
         "date": "2026-12-14",
-        "count": 565,
-        "commits": 412,
+        "count": 620,
+        "commits": 467,
         "pullRequests": 105,
         "reviews": 10
       },
       {
         "date": "2026-12-15",
-        "count": 3,
-        "commits": 1,
-        "pullRequests": 0,
+        "count": 295,
+        "commits": 145,
+        "pullRequests": 74,
         "reviews": 2
+      },
+      {
+        "date": "2026-12-16",
+        "count": 30,
+        "commits": 15,
+        "pullRequests": 15,
+        "reviews": 0
       }
     ],
     "last7Days": [
-      {
-        "date": "2026-12-09",
-        "count": 154,
-        "commits": 101,
-        "pullRequests": 41,
-        "reviews": 12
-      },
       {
         "date": "2026-12-10",
         "count": 117,
@@ -488,17 +481,24 @@
       },
       {
         "date": "2026-12-14",
-        "count": 565,
-        "commits": 412,
+        "count": 620,
+        "commits": 467,
         "pullRequests": 105,
         "reviews": 10
       },
       {
         "date": "2026-12-15",
-        "count": 3,
-        "commits": 1,
-        "pullRequests": 0,
+        "count": 295,
+        "commits": 145,
+        "pullRequests": 74,
         "reviews": 2
+      },
+      {
+        "date": "2026-12-16",
+        "count": 30,
+        "commits": 15,
+        "pullRequests": 15,
+        "reviews": 0
       }
     ]
   },
@@ -507,7 +507,7 @@
       "key": "agents",
       "colorIndex": 0,
       "label": "Coding agents & AI tooling",
-      "percent": 33.1,
+      "percent": 31.8,
       "contributions": 2931,
       "note": "openclaude · JiStats · node · Codex-warp · zero"
     },
@@ -515,7 +515,7 @@
       "key": "jmodguard",
       "colorIndex": 1,
       "label": "jModGuard",
-      "percent": 27.8,
+      "percent": 26.7,
       "contributions": 2457,
       "note": "Discord moderation bot (Rust)"
     },
@@ -523,15 +523,15 @@
       "key": "printing",
       "colorIndex": 2,
       "label": "3D printing",
-      "percent": 20.2,
-      "contributions": 1784,
+      "percent": 20.9,
+      "contributions": 1927,
       "note": "Deneb · solidcraft"
     },
     {
       "key": "games",
       "colorIndex": 3,
       "label": "Games & Factorio mods",
-      "percent": 11.6,
+      "percent": 11.1,
       "contributions": 1024,
       "note": "Yuoki Industries · Jat'z Distribution · Neon Convoy"
     },
@@ -539,8 +539,8 @@
       "key": "infra",
       "colorIndex": 4,
       "label": "CI & developer infra",
-      "percent": 7.1,
-      "contributions": 629,
+      "percent": 9.3,
+      "contributions": 860,
       "note": "MagicKites · Cap · pnpm"
     }
   ],
@@ -685,8 +685,8 @@
       "emoji": "🖨️",
       "color": "amber",
       "about": "Community firmware mod for the UltiMaker 2+ Connect: local-first, faster, safety-preserving.",
-      "commits": 1431,
-      "contributionsPastYear": 1739,
+      "commits": 1543,
+      "contributionsPastYear": 1882,
       "release": null,
       "homepage": "https://Deneb3D.dev"
     },
@@ -697,8 +697,8 @@
       "emoji": "🪁",
       "color": "slate",
       "about": "Self-hosted Buildkite agents on Bunny Magic Containers",
-      "commits": 461,
-      "contributionsPastYear": 597,
+      "commits": 563,
+      "contributionsPastYear": 828,
       "release": null,
       "homepage": null
     },
@@ -751,7 +751,7 @@
         "title": "Yuoki Industries",
         "about": "Please use together with Yuoki Industries Engines for best experience !\r\n\r\nadds more content like generators, ressource-transformations, machinery, turrets ...\r\n",
         "owner": "YuokiTani",
-        "downloads": 36894,
+        "downloads": 36902,
         "version": "1.3.4"
       },
       {
@@ -761,7 +761,7 @@
         "title": "Engines",
         "about": "additional/alternate power generation, MF, agriculture in a different way",
         "owner": "YuokiTani",
-        "downloads": 25400,
+        "downloads": 25405,
         "version": "1.3.5"
       },
       {
@@ -771,7 +771,7 @@
         "title": "Railways",
         "about": "Yuoki Industries - Railways is a decorative railway mod",
         "owner": "YuokiTani",
-        "downloads": 22264,
+        "downloads": 22276,
         "version": "1.4.1"
       },
       {
@@ -781,7 +781,7 @@
         "title": "YIR Uranium Power Trains",
         "about": "Adds cargo wagons and locomotives Uranium themed.",
         "owner": "YuokiTani",
-        "downloads": 15771,
+        "downloads": 15777,
         "version": "1.4.0"
       },
       {
@@ -791,7 +791,7 @@
         "title": "YIR Yuoki Railroads",
         "about": "Adds cargo wagons and locomotives Yuoki-Railroads themed.",
         "owner": "YuokiTani",
-        "downloads": 15687,
+        "downloads": 15695,
         "version": "1.4.0"
       },
       {
@@ -801,7 +801,7 @@
         "title": "YIR Americans",
         "about": "Adds some American style rolling stock.",
         "owner": "YuokiTani",
-        "downloads": 8298,
+        "downloads": 8303,
         "version": "1.4.0"
       },
       {
@@ -811,7 +811,7 @@
         "title": "Basic Robots",
         "about": "Basic construction and logistics robots for the early game.",
         "owner": "jatmn",
-        "downloads": 542,
+        "downloads": 543,
         "version": "0.3.1"
       },
       {
@@ -821,7 +821,7 @@
         "title": "Jat'z Distribution",
         "about": "Armored freight trucks and depots that supply your factory by road.",
         "owner": "jatmn",
-        "downloads": 331,
+        "downloads": 333,
         "version": "0.1.14"
       },
       {
@@ -841,7 +841,7 @@
         "title": "Yuoki Industries: Quinityn",
         "about": "Space Age planet for Yuoki Industries with liquid unicomp seas.",
         "owner": "jatmn",
-        "downloads": 152,
+        "downloads": 159,
         "version": "0.1.6"
       },
       {
@@ -861,7 +861,7 @@
         "title": "Profit from War",
         "about": "get rich from trade",
         "owner": "YuokiTani",
-        "downloads": 121,
+        "downloads": 122,
         "version": "0.5.1"
       },
       {
