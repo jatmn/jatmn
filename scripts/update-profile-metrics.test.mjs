@@ -3,7 +3,7 @@ import { mkdtemp, mkdir, copyFile, writeFile, readFile, readdir, rm } from "node
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
-import test from "node:test";
+import { test } from "bun:test";
 
 const readmeTemplate = ["profile:upstream", "profile:projects", "profile:factorio", "profile:activity"]
   .map((name) => `## ${name}\n<!-- ${name}:start -->\nstale\n<!-- ${name}:end -->\n`)
@@ -130,7 +130,7 @@ async function setup() {
   await writeFile(join(dir, "scripts/profile-config.mjs"), config);
   await writeFile(join(dir, "github.mjs"), githubMock);
   await writeFile(join(dir, "README.md"), readmeTemplate);
-  const run = (env = {}) => spawnSync(process.execPath, ["--import", join(dir, "github.mjs"), join(dir, "scripts/update.mjs")], {
+  const run = (env = {}) => spawnSync(process.execPath, ["--preload", join(dir, "github.mjs"), join(dir, "scripts/update.mjs")], {
     env: { ...process.env, GITHUB_TOKEN: "fixture-token", GITHUB_LOGIN: "jatmn", ...env },
     encoding: "utf8",
   });
