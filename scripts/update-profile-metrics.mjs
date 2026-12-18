@@ -328,11 +328,9 @@ async function fetchMergedPullRequests() {
   const query = `is:pr is:merged author:${login} ${searchScope}`;
   const repos = new Map();
   let after = null;
-  let total = 0;
   let page;
   do {
     page = (await graphql(mergedSearchQuery, { query, after })).search;
-    total = page.issueCount;
     for (const node of page.nodes) {
       if (node?.repository && isPublic(node.repository)) {
         repos.set(node.repository.nameWithOwner, node.repository.url);
@@ -340,7 +338,7 @@ async function fetchMergedPullRequests() {
     }
     after = page.pageInfo.endCursor;
   } while (page.pageInfo.hasNextPage);
-  return { total, repos };
+  return { total: page.issueCount, repos };
 }
 
 async function fetchDailyActivity(days) {

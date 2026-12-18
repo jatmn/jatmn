@@ -5,8 +5,9 @@
   "description": "Local-first GitHub profile README and metrics generator for jatmn.",
   "type": "module",
   "scripts": {
-    "update": "node scripts/update-profile-metrics.mjs",
-    "check": "node --check scripts/update-profile-metrics.mjs",
-    "test": "node scripts/update-profile-metrics.test.mjs"
-  }
+    "update": "bun scripts/update-profile-metrics.mjs",
+    "check": "bun check --no-script scripts && bun lint --max-warnings 0 scripts",
+    "test": "bun test scripts/update-profile-metrics.test.mjs"
+  },
+  "packageManager": "bun@1.5.0"
 }
