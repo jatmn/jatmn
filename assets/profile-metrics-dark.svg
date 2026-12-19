@@ -1,6 +1,6 @@
 <svg width="840" height="180" viewBox="0 0 840 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Focus and Velocity</title>
-  <desc id="desc">Where my time goes over the past 12 months (9,376 public contributions): Coding agents &amp; AI tooling 31%, jModGuard 26%, 3D printing 21%, Games &amp; Factorio mods 11%, CI &amp; developer infra 11%. Last 30 days: 2,966 commits, 1,248 pull requests, and 283 distinct PRs reviewed.</desc>
+  <desc id="desc">Where my time goes over the past 12 months (9,615 public contributions): Coding agents &amp; AI tooling 31%, jModGuard 27%, 3D printing 20%, CI &amp; developer infra 11%, Games &amp; Factorio mods 11%. Last 30 days: 3,046 commits, 1,323 pull requests, and 281 distinct PRs reviewed.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-variant-numeric: tabular-nums; }
@@ -23,8 +23,8 @@
   </style>
   <rect class="card" x=".5" y=".5" width="394" height="179" rx="10"/>
   <text class="fg" x="20" y="25" font-size="12.5" font-weight="700">Where my time goes · 12m</text>
-  <circle class="s0" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="96.15 314.16" stroke-dashoffset="0" transform="rotate(-90 76 94)"/><circle class="s1" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="79.81 314.16" stroke-dashoffset="-98.65" transform="rotate(-90 76 94)"/><circle class="s2" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="62.22 314.16" stroke-dashoffset="-180.96" transform="rotate(-90 76 94)"/><circle class="s3" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="31.74 314.16" stroke-dashoffset="-245.67" transform="rotate(-90 76 94)"/><circle class="s4" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="31.12 314.16" stroke-dashoffset="-279.92" transform="rotate(-90 76 94)"/>
-  <text class="mono fg" x="76" y="93" font-size="15.5" font-weight="700" text-anchor="middle">9,376</text>
+  <circle class="s0" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="93.95 314.16" stroke-dashoffset="0" transform="rotate(-90 76 94)"/><circle class="s1" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="80.75 314.16" stroke-dashoffset="-96.45" transform="rotate(-90 76 94)"/><circle class="s2" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="61.59 314.16" stroke-dashoffset="-179.7" transform="rotate(-90 76 94)"/><circle class="s4" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="32.69 314.16" stroke-dashoffset="-243.79" transform="rotate(-90 76 94)"/><circle class="s3" cx="76" cy="94" r="50" stroke-width="13.5" stroke-dasharray="31.74 314.16" stroke-dashoffset="-278.97" transform="rotate(-90 76 94)"/>
+  <text class="mono fg" x="76" y="93" font-size="15.5" font-weight="700" text-anchor="middle">9,615</text>
   <text class="mu" x="76" y="107" font-size="9.5" text-anchor="middle">public pts</text>
   <g transform="translate(150 44)">
     <circle class="a0" cx="5" cy="-4" r="4"/>
@@ -34,36 +34,36 @@
   <g transform="translate(150 68)">
     <circle class="a1" cx="5" cy="-4" r="4"/>
     <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">jModGuard</text>
-    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">26%</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">27%</text>
   </g>
   <g transform="translate(150 92)">
     <circle class="a2" cx="5" cy="-4" r="4"/>
     <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">3D printing</text>
-    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">21%</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">20%</text>
   </g>
   <g transform="translate(150 116)">
-    <circle class="a3" cx="5" cy="-4" r="4"/>
-    <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">Games &amp; Factorio mods</text>
-    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">11%</text>
-  </g>
-  <g transform="translate(150 140)">
     <circle class="a4" cx="5" cy="-4" r="4"/>
     <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">CI &amp; developer infra</text>
     <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">11%</text>
   </g>
+  <g transform="translate(150 140)">
+    <circle class="a3" cx="5" cy="-4" r="4"/>
+    <text class="fg" x="16" y="0" font-size="11.5" font-weight="600">Games &amp; Factorio mods</text>
+    <text class="mono mu" x="228" y="0" font-size="11" text-anchor="end">11%</text>
+  </g>
   <rect class="card" x="406.5" y=".5" width="433" height="179" rx="10"/>
   <text class="fg" x="424" y="25" font-size="12.5" font-weight="700">Velocity · 60 days</text>
-  <text class="mono mu" x="820" y="25" font-size="10.5" text-anchor="end">PRs +112% vs prior 30d</text>
-  <text x="424" y="51"><tspan class="mono c1" font-size="14.5" font-weight="700">2,966</tspan><tspan class="mu" font-size="10.5" dx="5">commits</tspan><tspan class="mono c2" font-size="14.5" font-weight="700" dx="18">1,248</tspan><tspan class="mu" font-size="10.5" dx="5">PRs</tspan><tspan class="mono c3" font-size="14.5" font-weight="700" dx="18">283</tspan><tspan class="mu" font-size="10.5" dx="5">reviews</tspan></text>
+  <text class="mono mu" x="820" y="25" font-size="10.5" text-anchor="end">PRs +121% vs prior 30d</text>
+  <text x="424" y="51"><tspan class="mono c1" font-size="14.5" font-weight="700">3,046</tspan><tspan class="mu" font-size="10.5" dx="5">commits</tspan><tspan class="mono c2" font-size="14.5" font-weight="700" dx="18">1,323</tspan><tspan class="mu" font-size="10.5" dx="5">PRs</tspan><tspan class="mono c3" font-size="14.5" font-weight="700" dx="18">281</tspan><tspan class="mu" font-size="10.5" dx="5">reviews</tspan></text>
   <line class="grid" x1="440" y1="80" x2="816" y2="80" stroke-dasharray="2 3"/>
   <line class="grid" x1="440" y1="116" x2="816" y2="116" stroke-dasharray="2 3"/>
   <text class="mono mu" x="435" y="83" font-size="8.5" text-anchor="end">582</text>
   <text class="mono mu" x="435" y="119" font-size="8.5" text-anchor="end">291</text>
   <rect class="sprint" x="745.9" y="78" width="44.61" height="74" rx="3"/>
-  <path class="area" d="M440 149.77 L446.37 143.59 L452.75 145.81 L459.12 140.99 L465.49 136.78 L471.86 149.28 L478.24 148.41 L484.61 144.21 L490.98 150.14 L497.36 149.15 L503.73 150.76 L510.1 141.61 L516.47 145.94 L522.85 142.72 L529.22 144.08 L535.59 142.35 L541.97 147.67 L548.34 145.44 L554.71 142.35 L561.08 147.3 L567.46 143.59 L573.83 142.85 L580.2 142.72 L586.58 145.2 L592.95 146.43 L599.32 149.28 L605.69 148.78 L612.07 147.92 L618.44 146.56 L624.81 140.74 L631.19 145.94 L637.56 138.76 L643.93 143.46 L650.31 116 L656.68 132.82 L663.05 146.19 L669.42 126.76 L675.8 114.27 L682.17 134.43 L688.54 124.91 L694.92 126.64 L701.29 134.31 L707.66 141.11 L714.03 146.43 L720.41 141.73 L726.78 138.89 L733.15 140.12 L739.53 142.35 L745.9 129.36 L752.27 123.67 L758.64 132.95 L765.02 137.28 L771.39 132.7 L777.76 137.4 L784.14 127.51 L790.51 80 L796.88 123.92 L803.25 141.24 L809.63 143.46 L816 151.26 L816 152 L440 152 Z"/>
-  <path class="line-daily" d="M440 149.77 L446.37 143.59 L452.75 145.81 L459.12 140.99 L465.49 136.78 L471.86 149.28 L478.24 148.41 L484.61 144.21 L490.98 150.14 L497.36 149.15 L503.73 150.76 L510.1 141.61 L516.47 145.94 L522.85 142.72 L529.22 144.08 L535.59 142.35 L541.97 147.67 L548.34 145.44 L554.71 142.35 L561.08 147.3 L567.46 143.59 L573.83 142.85 L580.2 142.72 L586.58 145.2 L592.95 146.43 L599.32 149.28 L605.69 148.78 L612.07 147.92 L618.44 146.56 L624.81 140.74 L631.19 145.94 L637.56 138.76 L643.93 143.46 L650.31 116 L656.68 132.82 L663.05 146.19 L669.42 126.76 L675.8 114.27 L682.17 134.43 L688.54 124.91 L694.92 126.64 L701.29 134.31 L707.66 141.11 L714.03 146.43 L720.41 141.73 L726.78 138.89 L733.15 140.12 L739.53 142.35 L745.9 129.36 L752.27 123.67 L758.64 132.95 L765.02 137.28 L771.39 132.7 L777.76 137.4 L784.14 127.51 L790.51 80 L796.88 123.92 L803.25 141.24 L809.63 143.46 L816 151.26" stroke-width="1.5" stroke-linejoin="round"/>
-  <path class="line-ma" d="M440 149.77 L446.37 146.68 L452.75 146.39 L459.12 145.04 L465.49 143.39 L471.86 144.37 L478.24 144.95 L484.61 144.15 L490.98 145.09 L497.36 145.57 L503.73 146.96 L510.1 147.65 L516.47 147.18 L522.85 146.36 L529.22 146.34 L535.59 145.23 L541.97 145.02 L548.34 144.26 L554.71 144.37 L561.08 144.56 L567.46 144.68 L573.83 144.51 L580.2 144.56 L586.58 144.21 L592.95 144.35 L599.32 145.34 L605.69 145.55 L612.07 146.17 L618.44 146.7 L624.81 146.42 L631.19 146.52 L637.56 145.43 L643.93 144.59 L650.31 139.91 L656.68 137.76 L663.05 137.7 L669.42 135.71 L675.8 131.18 L682.17 130.56 L688.54 127.91 L694.92 129.43 L701.29 129.64 L707.66 128.92 L714.03 131.73 L720.41 135.65 L726.78 136.29 L733.15 138.46 L739.53 140.71 L745.9 140 L752.27 137.51 L758.64 135.58 L765.02 134.95 L771.39 134.06 L777.76 133.67 L784.14 131.55 L790.51 124.5 L796.88 124.54 L803.25 125.72 L809.63 126.6 L816 129.25" stroke-width="2" stroke-linejoin="round"/>
-  <circle class="c2" cx="790.51" cy="80" r="3"/>
-  <text class="mono c2" x="782.51" y="74" font-size="9" font-weight="700" text-anchor="end">DEC 14 · 582</text>
-  <text class="mono mu" x="440" y="168" font-size="9.5">Oct 20</text><text class="mono mu" x="628" y="168" font-size="9.5" text-anchor="middle">Nov 18</text><text class="mono mu" x="816" y="168" font-size="9.5" text-anchor="end">Dec 18</text>
+  <path class="area" d="M440 143.59 L446.37 145.81 L452.75 140.99 L459.12 136.78 L465.49 149.28 L471.86 148.41 L478.24 144.21 L484.61 150.14 L490.98 149.15 L497.36 150.76 L503.73 141.61 L510.1 145.94 L516.47 142.72 L522.85 144.08 L529.22 142.35 L535.59 147.67 L541.97 145.44 L548.34 142.35 L554.71 147.3 L561.08 143.59 L567.46 142.85 L573.83 142.72 L580.2 145.2 L586.58 146.43 L592.95 149.28 L599.32 148.78 L605.69 147.92 L612.07 146.56 L618.44 140.74 L624.81 145.94 L631.19 138.76 L637.56 143.46 L643.93 116 L650.31 132.82 L656.68 146.19 L663.05 126.76 L669.42 114.27 L675.8 134.43 L682.17 124.91 L688.54 126.64 L694.92 134.31 L701.29 141.11 L707.66 146.43 L714.03 141.73 L720.41 138.89 L726.78 140.12 L733.15 142.35 L739.53 129.36 L745.9 123.67 L752.27 132.95 L758.64 137.28 L765.02 132.7 L771.39 137.4 L777.76 127.51 L784.14 80 L790.51 122.8 L796.88 141.24 L803.25 143.46 L809.63 130.72 L816 149.03 L816 152 L440 152 Z"/>
+  <path class="line-daily" d="M440 143.59 L446.37 145.81 L452.75 140.99 L459.12 136.78 L465.49 149.28 L471.86 148.41 L478.24 144.21 L484.61 150.14 L490.98 149.15 L497.36 150.76 L503.73 141.61 L510.1 145.94 L516.47 142.72 L522.85 144.08 L529.22 142.35 L535.59 147.67 L541.97 145.44 L548.34 142.35 L554.71 147.3 L561.08 143.59 L567.46 142.85 L573.83 142.72 L580.2 145.2 L586.58 146.43 L592.95 149.28 L599.32 148.78 L605.69 147.92 L612.07 146.56 L618.44 140.74 L624.81 145.94 L631.19 138.76 L637.56 143.46 L643.93 116 L650.31 132.82 L656.68 146.19 L663.05 126.76 L669.42 114.27 L675.8 134.43 L682.17 124.91 L688.54 126.64 L694.92 134.31 L701.29 141.11 L707.66 146.43 L714.03 141.73 L720.41 138.89 L726.78 140.12 L733.15 142.35 L739.53 129.36 L745.9 123.67 L752.27 132.95 L758.64 137.28 L765.02 132.7 L771.39 137.4 L777.76 127.51 L784.14 80 L790.51 122.8 L796.88 141.24 L803.25 143.46 L809.63 130.72 L816 149.03" stroke-width="1.5" stroke-linejoin="round"/>
+  <path class="line-ma" d="M440 143.59 L446.37 144.7 L452.75 143.46 L459.12 141.79 L465.49 143.29 L471.86 144.14 L478.24 144.15 L484.61 145.09 L490.98 145.57 L497.36 146.96 L503.73 147.65 L510.1 147.18 L516.47 146.36 L522.85 146.34 L529.22 145.23 L535.59 145.02 L541.97 144.26 L548.34 144.37 L554.71 144.56 L561.08 144.68 L567.46 144.51 L573.83 144.56 L580.2 144.21 L586.58 144.35 L592.95 145.34 L599.32 145.55 L605.69 146.17 L612.07 146.7 L618.44 146.42 L624.81 146.52 L631.19 145.43 L637.56 144.59 L643.93 139.91 L650.31 137.76 L656.68 137.7 L663.05 135.71 L669.42 131.18 L675.8 130.56 L682.17 127.91 L688.54 129.43 L694.92 129.64 L701.29 128.92 L707.66 131.73 L714.03 135.65 L720.41 136.29 L726.78 138.46 L733.15 140.71 L739.53 140 L745.9 137.51 L752.27 135.58 L758.64 134.95 L765.02 134.06 L771.39 133.67 L777.76 131.55 L784.14 124.5 L790.51 124.38 L796.88 125.56 L803.25 126.44 L809.63 126.16 L816 127.82" stroke-width="2" stroke-linejoin="round"/>
+  <circle class="c2" cx="784.14" cy="80" r="3"/>
+  <text class="mono c2" x="776.14" y="74" font-size="9" font-weight="700" text-anchor="end">DEC 14 · 582</text>
+  <text class="mono mu" x="440" y="168" font-size="9.5">Oct 21</text><text class="mono mu" x="628" y="168" font-size="9.5" text-anchor="middle">Nov 19</text><text class="mono mu" x="816" y="168" font-size="9.5" text-anchor="end">Dec 19</text>
 </svg>
